@@ -890,7 +890,7 @@ html.lenis body {
   }
 }
 
-/* "Built by operators" — black that settles into the dawn sky's own top colour
+/* Platform, the last section before the FAQ — black that settles into the dawn sky's own top colour
    (#080706, .dawn-sky), so it hands off to the FAQ's starfield with no seam. */
 .section-to-night {
   background: linear-gradient(to bottom, #000 45%, #080706 100%);

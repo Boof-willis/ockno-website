@@ -72,7 +72,7 @@ const BARS_PRIMARY = [75, 85, 80];
 
 export default function Platform() {
   return (
-    <section id="platform" className="ambient ambient-right py-20 md:py-28 bg-black">
+    <section id="platform" className="ambient ambient-right section-to-night py-20 md:py-28">
       <div className="max-w-[1440px] mx-auto px-6">
         {/* Asymmetric header: headline left, supporting copy right. */}
         <div className="grid lg:grid-cols-[1.2fr_1fr] gap-6 lg:gap-20 items-end mb-14 md:mb-16">
