@@ -226,6 +226,7 @@ export default async function PricingPage() {
                 "Pages, forms and sites",
                 "CRM, pipelines and automations",
                 ...included,
+                "MCP connector for Claude and other AI apps",
                 "As many workspaces as you need",
               ].map((f) => (
                 <li key={f} className="flex items-center gap-3 text-foreground">
