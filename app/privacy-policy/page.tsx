@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalShell title="Privacy Policy" lastUpdated="October 31, 2026">
+    <LegalShell title="Privacy Policy" lastUpdated="December 1, 2026">
       <section>
         <H2>Introduction</H2>
         <P>
@@ -34,17 +34,17 @@ export default function PrivacyPolicy() {
         <H3>Information You Provide</H3>
         <UL>
           <li>
-            <strong className="text-white">Account Information:</strong> Name,
+            <strong className="text-white">Account Information:</strong>{" "}Name,
             email address, company name, phone number, and billing information
             when you create an account or subscribe to our Services.
           </li>
           <li>
-            <strong className="text-white">CRM Data:</strong> Contact records,
+            <strong className="text-white">CRM Data:</strong>{" "}Contact records,
             lead information, and disposition data that you choose to sync from
             your connected CRM (such as GoHighLevel).
           </li>
           <li>
-            <strong className="text-white">Communications:</strong> Information
+            <strong className="text-white">Communications:</strong>{" "}Information
             you provide when contacting our support team or participating in
             surveys.
           </li>
@@ -53,13 +53,13 @@ export default function PrivacyPolicy() {
         <H3>Information Collected Automatically</H3>
         <UL>
           <li>
-            <strong className="text-white">Attribution Data:</strong> Google
+            <strong className="text-white">Attribution Data:</strong>{" "}Google
             Click IDs (gclid), Facebook Click IDs (fbclid), UTM parameters,
             landing page URLs, referral sources, and campaign identifiers
             associated with your leads.
           </li>
           <li>
-            <strong className="text-white">Usage Data:</strong> Log data, device
+            <strong className="text-white">Usage Data:</strong>{" "}Log data, device
             information, browser type, IP address, pages visited, and features
             used within our platform.
           </li>
@@ -71,24 +71,24 @@ export default function PrivacyPolicy() {
             below.
           </li>
           <li>
-            <strong className="text-white">Cookies and Tracking:</strong> We use
+            <strong className="text-white">Cookies and Tracking:</strong>{" "}We use
             cookies and similar technologies to maintain sessions, remember
             preferences, and analyze platform usage. Our website uses Google
             Analytics 4, which sets cookies to measure page views, traffic
             sources, and how visitors move through the site. See{" "}
-            <strong className="text-white">Website Analytics</strong> below.
+            <strong className="text-white">Website Analytics</strong>{" "}below.
           </li>
         </UL>
 
         <H3>Information from Third Parties</H3>
         <UL>
           <li>
-            <strong className="text-white">Integrated Platforms:</strong> Data
+            <strong className="text-white">Integrated Platforms:</strong>{" "}Data
             from CRMs, advertising platforms (Google Ads, Meta), Google
             Analytics, Google Search Console, Google Calendar, Google Drive,
             Google Sheets, YouTube, and other services you connect to Ockno. Our use of
             information received from Google APIs is described in the{" "}
-            <strong className="text-white">Google API Services</strong> and{" "}
+            <strong className="text-white">Google API Services</strong>{" "}and{" "}
             <strong className="text-white">YouTube API Services</strong>{" "}
             sections below.
           </li>
@@ -141,7 +141,7 @@ export default function PrivacyPolicy() {
             accounts based on your configuration.
           </li>
           <li>
-            <strong className="text-white">With Service Providers:</strong> We
+            <strong className="text-white">With Service Providers:</strong>{" "}We
             work with third-party vendors for hosting, payment processing,
             analytics, and customer support who are bound by confidentiality
             obligations. Our{" "}
@@ -154,13 +154,19 @@ export default function PrivacyPolicy() {
             page lists each one.
           </li>
           <li>
-            <strong className="text-white">With AI Providers:</strong> When you
+            <strong className="text-white">With AI Providers:</strong>{" "}When you
             use Ockno&apos;s AI features, your request and the parts of your
             account needed to answer it are sent to our AI model providers:
             Anthropic, OpenAI, and Google for the assistant, fal.ai for images and
             video you ask it to create, and Voyage AI for searching the business
             knowledge saved in your workspace. Anthropic, OpenAI, and Google do
             not use data sent through their APIs to train their models.
+          </li>
+          <li>
+            <strong className="text-white">With AI Apps You Connect:</strong>{" "}
+            When you connect an AI app such as Claude or ChatGPT to Ockno, the
+            app receives the answers to the requests it makes on your behalf.
+            See <A href="#connected-ai-apps">Connected AI Apps</A> below.
           </li>
           <li>
             <strong className="text-white">
@@ -171,17 +177,17 @@ export default function PrivacyPolicy() {
             delivered through Expo and Apple&apos;s push notification service.
           </li>
           <li>
-            <strong className="text-white">For Legal Compliance:</strong> When
+            <strong className="text-white">For Legal Compliance:</strong>{" "}When
             required by law, legal process, or to protect our rights, safety, or
             property.
           </li>
           <li>
-            <strong className="text-white">Business Transfers:</strong> In
+            <strong className="text-white">Business Transfers:</strong>{" "}In
             connection with a merger, acquisition, or sale of assets, your
             information may be transferred to the acquiring entity.
           </li>
           <li>
-            <strong className="text-white">With Your Consent:</strong> We may
+            <strong className="text-white">With Your Consent:</strong>{" "}We may
             share information for other purposes with your explicit consent.
           </li>
         </UL>
@@ -466,7 +472,7 @@ export default function PrivacyPolicy() {
         </P>
         <UL>
           <li>
-            <strong className="text-white">Notifications:</strong> If you allow
+            <strong className="text-white">Notifications:</strong>{" "}If you allow
             notifications, the app sends us your device&apos;s push notification
             token, its name, and the app version so we can deliver the alerts
             you choose. Notifications are delivered through Expo and Apple&apos;s
@@ -474,7 +480,7 @@ export default function PrivacyPolicy() {
             Settings at any time, and signing out of the app removes the token.
           </li>
           <li>
-            <strong className="text-white">Microphone and calls:</strong> The app
+            <strong className="text-white">Microphone and calls:</strong>{" "}The app
             uses your microphone only during a call you place or answer from your
             business number. Calls are carried by Twilio. Your workspace keeps a
             record of each call (the phone numbers, time, and length). If a
@@ -488,30 +494,30 @@ export default function PrivacyPolicy() {
             the items you pick. It does not read the rest of your photo library.
           </li>
           <li>
-            <strong className="text-white">Card payments:</strong> If your
+            <strong className="text-white">Card payments:</strong>{" "}If your
             business takes card payments on the phone, the app uses your
             location only while a payment is being taken, because our payment
             processor, Stripe, requires it to prevent fraud.
           </li>
           <li>
-            <strong className="text-white">AI features:</strong> Before the app
+            <strong className="text-white">AI features:</strong>{" "}Before the app
             sends anything to an AI provider, it shows you which providers it
             uses and asks for your permission. You can withdraw it at any time
             under AI data sharing in the app&apos;s Settings; the rest of the app
             keeps working without it.
           </li>
           <li>
-            <strong className="text-white">Sign-in:</strong> Your sign-in is
+            <strong className="text-white">Sign-in:</strong>{" "}Your sign-in is
             kept in your iPhone&apos;s Keychain.
           </li>
           <li>
-            <strong className="text-white">No tracking:</strong> The app does
+            <strong className="text-white">No tracking:</strong>{" "}The app does
             not track you across other companies&apos; apps or websites, does
             not use your device&apos;s advertising identifier, and contains no
             third-party advertising or analytics tools.
           </li>
           <li>
-            <strong className="text-white">Deleting your account:</strong> You
+            <strong className="text-white">Deleting your account:</strong>{" "}You
             can delete your account in the app under Settings, then Delete
             account. Your sign-in and profile are deleted right away. Records
             you added to a business, such as contacts and appointments, belong
@@ -520,6 +526,75 @@ export default function PrivacyPolicy() {
             finish it and email you when it is done.
           </li>
         </UL>
+      </section>
+
+      <section id="connected-ai-apps">
+        <H2>Connected AI Apps</H2>
+        <P className="mb-4">
+          You can connect Ockno to an AI app such as Claude, ChatGPT, Cursor,
+          Claude Code or Antigravity through Ockno&apos;s MCP connector (see{" "}
+          <A href="/ai-apps">Ockno in Claude and other AI apps</A>). This is how
+          it handles your information:
+        </P>
+        <UL>
+          <li>
+            <strong className="text-white">You choose:</strong>{" "}An app connects
+            only after you sign in to Ockno and allow it on Ockno&apos;s consent
+            screen, which shows the app and what it is asking for. Reading is
+            always included; working in the Studio is a separate choice you can
+            leave off.
+          </li>
+          <li>
+            <strong className="text-white">What the app receives:</strong>{" "}Only
+            the answers to the requests it makes, drawn from the businesses your
+            Ockno account can see and limited to what you allowed. That can
+            include personal information in your workspace, such as your
+            contacts&apos; names, phone numbers and email addresses, when the app
+            asks about them for you.
+          </li>
+          <li>
+            <strong className="text-white">What Ockno keeps about a
+            connection:</strong>{" "}The app&apos;s name and web address as it
+            registered them, the account that connected it, what you allowed,
+            when you connected it and when it last used Ockno. Its access
+            tokens are stored only as one-way hashes. Ockno does not receive your
+            conversations with the app; it receives only the requests the app
+            sends to Ockno.
+          </li>
+          <li>
+            <strong className="text-white">Changes in the Studio:</strong>{" "}Every
+            change an app makes to a video project is recorded in that
+            project&apos;s list of changes with the app&apos;s name, and can be
+            undone there. Pictures made for the app to look at, such as stills
+            from your footage, are stored with your workspace&apos;s files.
+          </li>
+          <li>
+            <strong className="text-white">The app&apos;s own handling:</strong>{" "}
+            Once an answer reaches the app, the app&apos;s provider (for example
+            Anthropic for Claude or OpenAI for ChatGPT) handles it under its own
+            terms and privacy policy. Ockno does not sell your information to
+            these providers and does not send them anything the app did not ask
+            for.
+          </li>
+          <li>
+            <strong className="text-white">How long it is kept:</strong>{" "}Access
+            tokens expire after one hour and refresh tokens after 30 days, and
+            expired tokens are deleted a day later. When a request takes longer
+            than the app waits, its answer is kept for up to 30 minutes so the
+            app can collect it, then deleted.
+          </li>
+          <li>
+            <strong className="text-white">Disconnecting:</strong>{" "}In Ockno, open
+            Settings, then Account, then Connected Apps, and choose Disconnect.
+            Every token issued to that app is deleted at once and its next
+            request is refused. You can also remove Ockno inside the app.
+            Deleting your Ockno account disconnects every app the same way.
+          </li>
+        </UL>
+        <P className="mt-4">
+          Questions about connected apps go to the contact details at the end of
+          this policy.
+        </P>
       </section>
 
       <section>
@@ -572,7 +647,7 @@ export default function PrivacyPolicy() {
           site or campaign that brought you here. This is separate from the
           Google Analytics data you may connect to Ockno as a customer, which is
           covered in the{" "}
-          <strong className="text-white">Google API Services</strong> section
+          <strong className="text-white">Google API Services</strong>{" "}section
           above.
         </P>
         <P className="mt-4">
@@ -604,31 +679,31 @@ export default function PrivacyPolicy() {
         </P>
         <UL>
           <li>
-            <strong className="text-white">Access:</strong> Request a copy of the
+            <strong className="text-white">Access:</strong>{" "}Request a copy of the
             personal information we hold about you.
           </li>
           <li>
-            <strong className="text-white">Correction:</strong> Request
+            <strong className="text-white">Correction:</strong>{" "}Request
             correction of inaccurate or incomplete information.
           </li>
           <li>
-            <strong className="text-white">Deletion:</strong> Request deletion of
+            <strong className="text-white">Deletion:</strong>{" "}Request deletion of
             your personal information, subject to certain exceptions. You can
             also delete your account yourself in the Ockno iPhone app (see{" "}
-            <strong className="text-white">Ockno iPhone App</strong> above).
+            <strong className="text-white">Ockno iPhone App</strong>{" "}above).
           </li>
           <li>
-            <strong className="text-white">Portability:</strong> Request a
+            <strong className="text-white">Portability:</strong>{" "}Request a
             portable copy of your data in a structured format.
           </li>
           <li>
-            <strong className="text-white">Opt-Out:</strong> Unsubscribe from
+            <strong className="text-white">Opt-Out:</strong>{" "}Unsubscribe from
             marketing communications at any time, and opt out of website
             analytics as described under{" "}
-            <strong className="text-white">Website Analytics</strong> above.
+            <strong className="text-white">Website Analytics</strong>{" "}above.
           </li>
           <li>
-            <strong className="text-white">Restrict Processing:</strong> Request
+            <strong className="text-white">Restrict Processing:</strong>{" "}Request
             limitation of how we process your data in certain circumstances.
           </li>
         </UL>

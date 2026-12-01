@@ -22,6 +22,15 @@ export default function Support() {
       </section>
 
       <section>
+        <H2>Claude, ChatGPT and other AI apps</H2>
+        <P>
+          To use Ockno from an AI app, see{" "}
+          <A href="/ai-apps">Ockno in Claude and other AI apps</A>: what it
+          can read and do, how to connect, and how to disconnect.
+        </P>
+      </section>
+
+      <section>
         <H2>Signing in</H2>
         <UL>
           <li>

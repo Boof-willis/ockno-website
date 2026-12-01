@@ -1,0 +1,227 @@
+import type { Metadata } from "next";
+import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
+
+/* The public documentation for Ockno's MCP connector (Claude's connector directory asks for one).
+   Keep it in step with the app's Settings > Account > Connected Apps panel (ockno-app
+   components/account/ConnectedAppsPanel.tsx) and with what the API offers (ockno-api utils/mcp). */
+
+export const metadata: Metadata = {
+  title: "Ockno in Claude and other AI apps | Ockno",
+  description:
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, how to connect, and how to disconnect.",
+  alternates: { canonical: "/ai-apps" },
+};
+
+const MCP_URL = "https://api.ockno.com/mcp";
+const EMAIL = "hello@ockno.com";
+
+function Address() {
+  return (
+    <pre className="mt-3 mb-4 overflow-x-auto rounded-lg border border-border bg-foreground/[0.04] px-4 py-3 font-mono text-sm text-foreground">
+      {MCP_URL}
+    </pre>
+  );
+}
+
+function Code({ children }: { children: React.ReactNode }) {
+  return (
+    <pre className="mt-3 mb-4 overflow-x-auto whitespace-pre rounded-lg border border-border bg-foreground/[0.04] px-4 py-3 font-mono text-sm text-foreground">
+      {children}
+    </pre>
+  );
+}
+
+function OL({ children, start }: { children: React.ReactNode; start?: number }) {
+  return <ol start={start} className="list-decimal list-inside space-y-2 text-muted-foreground ml-4">{children}</ol>;
+}
+
+export default function AiApps() {
+  return (
+    <LegalShell title="Ockno in Claude and other AI apps">
+      <section>
+        <P>
+          Connect Ockno to the AI app you already use, and ask it about your
+          business in your own words. It reads your Ockno the way you see it:
+          your leads and pipeline, your follow-up, your ads, your website, your
+          reviews and your numbers. If you let it, it can also edit and export
+          your video ads in Ockno&apos;s Studio.
+        </P>
+        <P className="mt-4">
+          The connection works with any app that supports remote MCP servers,
+          including Claude, ChatGPT, Cursor, Claude Code and Antigravity.
+          Ockno&apos;s address for AI apps is:
+        </P>
+        <Address />
+      </section>
+
+      <section>
+        <H2>What it can read</H2>
+        <P className="mb-4">
+          Everything below is read live from Ockno and from the accounts you
+          connected to it, for the businesses your Ockno account can see, and
+          nothing more:
+        </P>
+        <UL>
+          <li>An overview of a business: its last 30 days, open tasks, what is connected and what to set up next</li>
+          <li>Leads and contacts, opportunities and the pipeline stage each one is on</li>
+          <li>Tasks, calendar bookings and booking pages</li>
+          <li>Follow-up automations and what each step did for each person</li>
+          <li>Reporting: leads, bookings, revenue and ad spend, and A/B test results</li>
+          <li>Google and Meta ad performance, keywords, search terms and Local Services leads</li>
+          <li>Websites and landing pages, website traffic and Google Search performance</li>
+          <li>Google reviews, Business Profile posts and photos, and social posts</li>
+          <li>Store sales, buyers, products, discounts and invoices</li>
+          <li>Documents, sheets and the media library</li>
+          <li>What Ockno knows about the business: its offer, customers, pricing and competitors</li>
+        </UL>
+      </section>
+
+      <section>
+        <H2>What it can do in the Studio</H2>
+        <P className="mb-4">
+          Working in the Studio is a separate permission you choose when you
+          connect, and you can leave it off. With it, the app can:
+        </P>
+        <UL>
+          <li>Look at the footage in your media library and at a cut as it will export</li>
+          <li>Start a video project, or copy one to make a variation</li>
+          <li>Edit a cut: order and trim clips, add captions and graphics, tighten pauses, cut to the music</li>
+          <li>Export a finished video to your media library</li>
+        </UL>
+        <P className="mt-4">
+          Every change it makes is listed under Changes in that project&apos;s
+          editor, marked with the app that made it, and you can put the project
+          back to how it was before any of them.
+        </P>
+      </section>
+
+      <section>
+        <H2>What it can&apos;t do</H2>
+        <UL>
+          <li>Send texts, emails or messages to anyone</li>
+          <li>Create, change, start or pause ads, or spend ad money</li>
+          <li>Change contacts, pipelines, automations, pages or settings</li>
+          <li>Connect or disconnect accounts, or buy phone numbers</li>
+          <li>Generate new images, video, voices or music, or spend AI credits</li>
+          <li>Anything Ockno asks you to confirm before it happens</li>
+        </UL>
+        <P className="mt-4">
+          When you ask for one of these, the app tells you how to do it and
+          gives you a link to the right page in Ockno.
+        </P>
+      </section>
+
+      <section>
+        <H2>Connect</H2>
+        <P className="mb-2">
+          You need an Ockno account. Connecting signs you in to Ockno and shows
+          you what the app is asking for before you allow it.
+        </P>
+
+        <H3>Claude</H3>
+        <OL>
+          <li>In Claude, open Settings, then Connectors.</li>
+          <li>
+            Find Ockno under Browse connectors, or choose Add custom connector,
+            name it Ockno and paste the address above.
+          </li>
+          <li>Choose Connect, sign in to Ockno and pick what Claude may do.</li>
+        </OL>
+
+        <H3>ChatGPT</H3>
+        <OL>
+          <li>In ChatGPT, open Settings, then Apps, then Advanced settings, and turn on Developer mode.</li>
+          <li>Back in Apps, choose Create, name it Ockno, paste the address above and choose OAuth.</li>
+          <li>Sign in to Ockno and pick what ChatGPT may do.</li>
+        </OL>
+        <P className="mt-2">Developer mode is not on every ChatGPT plan.</P>
+
+        <H3>Claude Code</H3>
+        <P>Run this in your terminal, then run /mcp in Claude Code, choose Ockno and sign in.</P>
+        <Code>{`claude mcp add --transport http ockno ${MCP_URL}`}</Code>
+
+        <H3>Cursor</H3>
+        <P>
+          In Ockno, open Settings, then Account, then Connected Apps, choose
+          Cursor and then Add to Cursor. Or add the address above as a remote
+          MCP server in Cursor&apos;s MCP settings.
+        </P>
+
+        <H3>Antigravity</H3>
+        <OL>
+          <li>In Antigravity, open MCP Servers, choose Manage MCP Servers, then View raw config.</li>
+          <li>Add this inside mcpServers and save.</li>
+        </OL>
+        <Code>{`"ockno": {\n  "serverUrl": "${MCP_URL}"\n}`}</Code>
+        <OL start={3}>
+          <li>Choose Authenticate next to Ockno, sign in to Ockno and allow it.</li>
+          <li>If Antigravity asks for a code, copy the one shown after you allow it and paste it there.</li>
+        </OL>
+      </section>
+
+      <section>
+        <H2>Things to ask</H2>
+        <UL>
+          <li>How did my business do in the last 30 days?</li>
+          <li>Which leads came in this week, and where did they come from?</li>
+          <li>Why didn&apos;t Jane get the follow-up text?</li>
+          <li>Which Google search terms cost the most without bringing a lead?</li>
+          <li>What are people saying in my latest Google reviews?</li>
+          <li>Tighten the pauses in my newest video ad, add captions and export it.</li>
+        </UL>
+      </section>
+
+      <section>
+        <H2>Several businesses</H2>
+        <P>
+          If your Ockno account manages more than one business, the app sees
+          each one you can see in Ockno and asks which you mean. Links it gives
+          you open Ockno on that business.
+        </P>
+      </section>
+
+      <section>
+        <H2>Slow requests</H2>
+        <P>
+          Looking at large video files or at a long cut can take a minute or
+          more the first time. When a request takes longer than the app will
+          wait, Ockno keeps working on it and tells the app to ask again; the
+          second ask returns the result without starting the work over.
+        </P>
+      </section>
+
+      <section>
+        <H2>See and disconnect apps</H2>
+        <P>
+          In Ockno, open Settings, then Account, then Connected Apps. It lists
+          every app you connected, what you allowed it, when you connected it
+          and when it last used Ockno. Disconnect ends the connection at once:
+          the app&apos;s next request is refused. You can also remove Ockno in
+          the app itself.
+        </P>
+        <P className="mt-4">
+          To change what an app may do, for example to add the Studio, connect
+          it again and choose again.
+        </P>
+      </section>
+
+      <section>
+        <H2>Your data</H2>
+        <P>
+          Ockno sends the app only the answers to what it asks for. What the app
+          does with them is covered by that app&apos;s own privacy policy. Our{" "}
+          <A href="/privacy-policy#connected-ai-apps">Privacy Policy</A> explains
+          what Ockno keeps about each connection.
+        </P>
+      </section>
+
+      <section>
+        <H2>Help</H2>
+        <P>
+          Email <A href={`mailto:${EMAIL}`}>{EMAIL}</A> and tell us which app
+          you are connecting and what you see.
+        </P>
+      </section>
+    </LegalShell>
+  );
+}
