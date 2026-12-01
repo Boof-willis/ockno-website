@@ -493,38 +493,38 @@ export default function Terms() {
         <H2>16. General Provisions</H2>
         <UL>
           <li>
-            <strong className="text-white">Entire Agreement:</strong> These Terms,
+            <strong className="text-white">Entire Agreement:</strong>{" "}These Terms,
             together with our Privacy Policy, constitute the entire agreement
             between you and Ockno regarding the Services.
           </li>
           <li>
-            <strong className="text-white">Amendments:</strong> We may modify these
+            <strong className="text-white">Amendments:</strong>{" "}We may modify these
             Terms at any time by posting the revised version on our website.
             Material changes will be communicated with reasonable notice. Continued
             use after changes become effective constitutes acceptance.
           </li>
           <li>
-            <strong className="text-white">Severability:</strong> If any provision
+            <strong className="text-white">Severability:</strong>{" "}If any provision
             of these Terms is found to be unenforceable, the remaining provisions
             shall continue in full force and effect.
           </li>
           <li>
-            <strong className="text-white">Waiver:</strong> Our failure to enforce
+            <strong className="text-white">Waiver:</strong>{" "}Our failure to enforce
             any right or provision of these Terms shall not constitute a waiver of
             such right or provision.
           </li>
           <li>
-            <strong className="text-white">Assignment:</strong> You may not assign
+            <strong className="text-white">Assignment:</strong>{" "}You may not assign
             or transfer these Terms without our prior written consent. We may
             assign our rights and obligations without restriction.
           </li>
           <li>
-            <strong className="text-white">Notices:</strong> We may provide notices
+            <strong className="text-white">Notices:</strong>{" "}We may provide notices
             to you via email, through the Services, or by posting on our website.
             You may contact us at the address provided below.
           </li>
           <li>
-            <strong className="text-white">Force Majeure:</strong> We shall not be
+            <strong className="text-white">Force Majeure:</strong>{" "}We shall not be
             liable for any failure or delay in performance due to circumstances
             beyond our reasonable control.
           </li>
