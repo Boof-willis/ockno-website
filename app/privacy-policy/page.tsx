@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalShell title="Privacy Policy" lastUpdated="December 1, 2026">
+    <LegalShell title="Privacy Policy" lastUpdated="December 2, 2026">
       <section>
         <H2>Introduction</H2>
         <P>
@@ -541,8 +541,8 @@ export default function PrivacyPolicy() {
             <strong className="text-white">You choose:</strong>{" "}An app connects
             only after you sign in to Ockno and allow it on Ockno&apos;s consent
             screen, which shows the app and what it is asking for. Reading is
-            always included; working in the Studio is a separate choice you can
-            leave off.
+            always included; working in the Studio and building forms are
+            separate choices you can leave off.
           </li>
           <li>
             <strong className="text-white">What the app receives:</strong>{" "}Only
@@ -567,6 +567,14 @@ export default function PrivacyPolicy() {
             project&apos;s list of changes with the app&apos;s name, and can be
             undone there. Pictures made for the app to look at, such as stills
             from your footage, are stored with your workspace&apos;s files.
+          </li>
+          <li>
+            <strong className="text-white">Forms:</strong>{" "}A form an app builds is
+            saved in your workspace and records each submission as a contact, like
+            any Ockno form. An app can set Ockno to email each submission only to
+            your own team or an address at your own domain, never to the person who
+            filled in the form. The automation it sets up says which app made it,
+            and you can turn it off or delete it in Ockno.
           </li>
           <li>
             <strong className="text-white">The app&apos;s own handling:</strong>{" "}

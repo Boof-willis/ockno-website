@@ -8,7 +8,7 @@ import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Ockno in Claude and other AI apps | Ockno",
   description:
-    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, how to connect, and how to disconnect.",
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio and with forms, how to connect, and how to disconnect.",
   alternates: { canonical: "/ai-apps" },
 };
 
@@ -44,7 +44,8 @@ export default function AiApps() {
           business in your own words. It reads your Ockno the way you see it:
           your leads and pipeline, your follow-up, your ads, your website, your
           reviews and your numbers. If you let it, it can also edit and export
-          your video ads in Ockno&apos;s Studio.
+          your video ads in Ockno&apos;s Studio, and build forms for your website
+          that email you each inquiry.
         </P>
         <P className="mt-4">
           The connection works with any app that supports remote MCP servers,
@@ -96,11 +97,31 @@ export default function AiApps() {
       </section>
 
       <section>
+        <H2>What it can do with forms</H2>
+        <P className="mb-4">
+          Building forms is another separate permission you choose when you
+          connect. With it, the app can:
+        </P>
+        <UL>
+          <li>Build a lead form in your brand&apos;s style and give you the snippet to put it on your website</li>
+          <li>Tell you what to add to a form already on your website so its submissions reach Ockno, while the form keeps working as it does now</li>
+          <li>Have each submission emailed to you or your team, with the person&apos;s answers</li>
+        </UL>
+        <P className="mt-4">
+          It emails only your own team or an address at your own domain, and
+          never the person who filled in the form. Each submission is also saved
+          as a contact in Ockno. The form shows under Forms and the email under
+          Automations, where you can change, turn off or delete either.
+        </P>
+      </section>
+
+      <section>
         <H2>What it can&apos;t do</H2>
         <UL>
-          <li>Send texts, emails or messages to anyone</li>
+          <li>Send texts, emails or messages to your contacts</li>
+          <li>Change your website, or publish anything on it</li>
           <li>Create, change, start or pause ads, or spend ad money</li>
-          <li>Change contacts, pipelines, automations, pages or settings</li>
+          <li>Change contacts, pipelines, existing automations, pages or settings</li>
           <li>Connect or disconnect accounts, or buy phone numbers</li>
           <li>Generate new images, video, voices or music, or spend AI credits</li>
           <li>Anything Ockno asks you to confirm before it happens</li>
@@ -168,6 +189,7 @@ export default function AiApps() {
           <li>Which Google search terms cost the most without bringing a lead?</li>
           <li>What are people saying in my latest Google reviews?</li>
           <li>Tighten the pauses in my newest video ad, add captions and export it.</li>
+          <li>Build a contact form for my website and email me every inquiry.</li>
         </UL>
       </section>
 
@@ -200,8 +222,8 @@ export default function AiApps() {
           the app itself.
         </P>
         <P className="mt-4">
-          To change what an app may do, for example to add the Studio, connect
-          it again and choose again.
+          To change what an app may do, for example to add the Studio or forms,
+          connect it again and choose again.
         </P>
       </section>
 
