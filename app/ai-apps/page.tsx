@@ -8,7 +8,7 @@ import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Ockno in Claude and other AI apps | Ockno",
   description:
-    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio and with forms, how to connect, and how to disconnect.",
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms and with automations, how to connect, and how to disconnect.",
   alternates: { canonical: "/ai-apps" },
 };
 
@@ -44,8 +44,9 @@ export default function AiApps() {
           business in your own words. It reads your Ockno the way you see it:
           your leads and pipeline, your follow-up, your ads, your website, your
           reviews and your numbers. If you let it, it can also edit and export
-          your video ads in Ockno&apos;s Studio, and build forms for your website
-          that email you each inquiry.
+          your video ads in Ockno&apos;s Studio, build forms for your website
+          that email you each inquiry, and write follow-up automations for you
+          to turn on.
         </P>
         <P className="mt-4">
           The connection works with any app that supports remote MCP servers,
@@ -116,12 +117,35 @@ export default function AiApps() {
       </section>
 
       <section>
+        <H2>What it can do with automations</H2>
+        <P className="mb-4">
+          Building automations is another separate permission you choose when
+          you connect. With it, the app can:
+        </P>
+        <UL>
+          <li>Write a follow-up automation: what starts it, and the emails, texts and other steps that follow</li>
+          <li>Change an automation, such as its wording, its timing or who gets an alert</li>
+          <li>Turn an automation off</li>
+        </UL>
+        <P className="mt-4">
+          An automation the app writes is saved switched off. You read it in
+          Ockno and turn it on yourself, so nothing reaches your contacts until
+          you say so. The one kind it can turn on is an alert to your own team,
+          such as an email to you when a lead comes in. An automation that is
+          already running and messages your contacts can&apos;t be changed by
+          the app while it runs: it has to be turned off first, and you turn
+          it back on. Each change is listed in the automation&apos;s history
+          with the app&apos;s name.
+        </P>
+      </section>
+
+      <section>
         <H2>What it can&apos;t do</H2>
         <UL>
-          <li>Send texts, emails or messages to your contacts</li>
+          <li>Send texts, emails or messages to your contacts, or turn on an automation that does</li>
           <li>Change your website, or publish anything on it</li>
           <li>Create, change, start or pause ads, or spend ad money</li>
-          <li>Change contacts, pipelines, existing automations, pages or settings</li>
+          <li>Change contacts, pipelines, pages or settings</li>
           <li>Connect or disconnect accounts, or buy phone numbers</li>
           <li>Generate new images, video, voices or music, or spend AI credits</li>
           <li>Anything Ockno asks you to confirm before it happens</li>
@@ -190,6 +214,7 @@ export default function AiApps() {
           <li>What are people saying in my latest Google reviews?</li>
           <li>Tighten the pauses in my newest video ad, add captions and export it.</li>
           <li>Build a contact form for my website and email me every inquiry.</li>
+          <li>Write a follow-up that texts a new lead after five minutes, for me to check and turn on.</li>
         </UL>
       </section>
 
@@ -222,8 +247,8 @@ export default function AiApps() {
           the app itself.
         </P>
         <P className="mt-4">
-          To change what an app may do, for example to add the Studio or forms,
-          connect it again and choose again.
+          To change what an app may do, for example to add the Studio, forms or
+          automations, connect it again and choose again.
         </P>
       </section>
 
