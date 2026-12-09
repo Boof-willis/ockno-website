@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { CatalogPlan } from "@/lib/pricing";
 import { credits, dollars } from "@/lib/pricing";
-import { signupUrl } from "@/lib/links";
+import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 
 /**
  * The Max tier is five plans sold as one card: a slider picks how many credits, and the price and
@@ -50,14 +50,16 @@ export default function MaxTierCard({ steps, tagline }: { steps: CatalogPlan[]; 
         </span>
       </label>
 
-      <div className="mt-auto pt-8">
-        <a
-          href={signupUrl(plan.key)}
-          className="btn-lift btn-pill btn-pill-primary w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        >
-          Choose {plan.label}
-        </a>
-      </div>
+      {SIGNUPS_OPEN && (
+        <div className="mt-auto pt-8">
+          <a
+            href={signupUrl(plan.key)}
+            className="btn-lift btn-pill btn-pill-primary w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            Choose {plan.label}
+          </a>
+        </div>
+      )}
     </div>
   );
 }

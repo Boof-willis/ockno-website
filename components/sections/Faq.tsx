@@ -1,5 +1,5 @@
 import Icon from "../ui/Icon";
-import { signupUrl } from "@/lib/links";
+import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 
 const FAQS = [
   {
@@ -70,10 +70,12 @@ export default function Faq() {
             No sales-page spin — including the honest answer on how fast
             you&apos;ll see results.
           </p>
-          <a href={signupUrl()} className="btn-lift btn-pill btn-pill-ghost focus:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-            Start free
-            <Icon icon="solar:arrow-right-linear" width={16} />
-          </a>
+          {SIGNUPS_OPEN && (
+            <a href={signupUrl()} className="btn-lift btn-pill btn-pill-ghost focus:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+              Start free
+              <Icon icon="solar:arrow-right-linear" width={16} />
+            </a>
+          )}
         </div>
 
         <div className="divide-y divide-border border-t border-border">
