@@ -541,8 +541,9 @@ export default function PrivacyPolicy() {
             <strong className="text-white">You choose:</strong>{" "}An app connects
             only after you sign in to Ockno and allow it on Ockno&apos;s consent
             screen, which shows the app and what it is asking for. Reading is
-            always included; working in the Studio, building forms and building
-            automations are separate choices you can leave off.
+            always included; working in the Studio, building forms, building
+            automations and adding to what Ockno knows about your business are
+            separate choices you can leave off.
           </li>
           <li>
             <strong className="text-white">What the app receives:</strong>{" "}Only
@@ -583,6 +584,15 @@ export default function PrivacyPolicy() {
             on only an alert to your own team, and can turn any automation off.
             Each change is recorded in the automation&apos;s history with the
             app&apos;s name.
+          </li>
+          <li>
+            <strong className="text-white">What Ockno knows about your
+            business:</strong>{" "}Something an app adds is saved in your
+            workspace as a note, with the app&apos;s name, and is not shown to
+            your website visitors. A change an app suggests to a fact is saved
+            beside that fact, with the app&apos;s name, and the fact stays as it
+            is. Only you or your team can keep a note, accept a suggested
+            change, or delete either, on the Brain page.
           </li>
           <li>
             <strong className="text-white">The app&apos;s own handling:</strong>{" "}

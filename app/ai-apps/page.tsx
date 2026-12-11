@@ -8,7 +8,7 @@ import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Ockno in Claude and other AI apps | Ockno",
   description:
-    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms and with automations, how to connect, and how to disconnect.",
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms, with automations and with what Ockno knows about your business, how to connect, and how to disconnect.",
   alternates: { canonical: "/ai-apps" },
 };
 
@@ -45,8 +45,9 @@ export default function AiApps() {
           your leads and pipeline, your follow-up, your ads, your website, your
           reviews and your numbers. If you let it, it can also edit and export
           your video ads in Ockno&apos;s Studio, build forms for your website
-          that email you each inquiry, and write follow-up automations for you
-          to turn on.
+          that email you each inquiry, write follow-up automations for you
+          to turn on, and add what you tell it to what Ockno knows about your
+          business.
         </P>
         <P className="mt-4">
           The connection works with any app that supports remote MCP servers,
@@ -136,6 +137,30 @@ export default function AiApps() {
           the app while it runs: it has to be turned off first, and you turn
           it back on. Each change is listed in the automation&apos;s history
           with the app&apos;s name.
+        </P>
+      </section>
+
+      <section>
+        <H2>What it can do with what Ockno knows</H2>
+        <P className="mb-4">
+          Ockno keeps what it knows about your business in one place, the
+          Brain, and uses those facts in everything it writes for you. Adding
+          to the Brain is another separate permission you choose when you
+          connect. With it, the app can:
+        </P>
+        <UL>
+          <li>Go through what Ockno knows with you: every fact, which facts may be out of date, and what is missing</li>
+          <li>Add something you tell it about your business, as a note</li>
+          <li>Suggest a change to a fact that is already there</li>
+        </UL>
+        <P className="mt-4">
+          A note is not yet one of your facts. Ockno reads a note as a hint,
+          your website&apos;s chat never repeats a note to visitors, and the
+          note waits on the Brain page until you keep or dismiss it. A
+          suggested change leaves the fact exactly as it is until you accept
+          the change, also on the Brain page. The app can&apos;t keep a note
+          for you, delete a fact, or choose which facts your website visitors
+          are told.
         </P>
       </section>
 
@@ -247,8 +272,8 @@ export default function AiApps() {
           the app itself.
         </P>
         <P className="mt-4">
-          To change what an app may do, for example to add the Studio, forms or
-          automations, connect it again and choose again.
+          To change what an app may do, for example to add the Studio, forms,
+          automations or the Brain, connect it again and choose again.
         </P>
       </section>
 
