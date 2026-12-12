@@ -80,7 +80,11 @@ function faqs(c: Catalog) {
     },
     {
       q: "How are phone numbers and texts billed?",
-      a: "At the rates on this page, on the same card as your plan. Each number is billed monthly until you release it. Texts, calls and emails are added up over the month and billed with your plan.",
+      a: "At the rates on this page, on the same bill as your plan. Each number is billed monthly until you release it. Texts, calls and emails are added up over the month and billed with your plan.",
+    },
+    {
+      q: "I installed Ockno from the Shopify App Store. How am I billed?",
+      a: "Your plan and your usage appear on your Shopify bill, at the same prices as on this page, and no card is needed. You approve the plan in Shopify, along with a limit for texts, numbers, email and calls. You only pay for what you use.",
     },
     {
       q: "Can I change plans?",
@@ -291,8 +295,8 @@ export default async function PricingPage() {
                 Numbers, texts and calls.
               </h2>
               <p className="mt-5 text-muted-foreground">
-                These are set by the phone carriers and billed to the same card as your plan. You only pay
-                for what you use.
+                These are set by the phone carriers and billed with your plan. You only pay for what
+                you use.
               </p>
             </div>
             <div className="space-y-8">
