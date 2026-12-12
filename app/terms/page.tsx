@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function Terms() {
   return (
-    <LegalShell title="Terms of Service" lastUpdated="September 21, 2026">
+    <LegalShell title="Terms of Service" lastUpdated="December 12, 2026">
       <section>
         <H2>1. Agreement to Terms</H2>
         <P>
@@ -271,6 +271,32 @@ export default function Terms() {
           <li>
             You are responsible for maintaining valid credentials and
             authorizations for connected accounts
+          </li>
+        </UL>
+
+        <H3>Shopify</H3>
+        <P className="mb-4">
+          If you install the Ockno app from the Shopify App Store or connect
+          a Shopify store to the Services, these Terms are the agreement
+          between you and Ockno for the app. You acknowledge that:
+        </P>
+        <UL>
+          <li>Ockno is solely responsible for the Ockno app</li>
+          <li>
+            Shopify is not liable for any fault in the Ockno app or for any
+            harm that may result from installing or using the Ockno app
+          </li>
+          <li>
+            Except where Shopify expressly states otherwise, Shopify cannot
+            provide assistance with installing or using the Ockno app.
+            Support for the Ockno app comes from Ockno
+          </li>
+          <li>
+            Ockno is solely responsible for any liability that may arise from
+            your access to or use of the Ockno app, including the
+            development, use, marketing, distribution and support of the
+            Ockno app, and Ockno&apos;s access to and use, distribution and
+            storage of your store&apos;s data
           </li>
         </UL>
 
