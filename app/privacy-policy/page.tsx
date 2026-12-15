@@ -542,8 +542,9 @@ export default function PrivacyPolicy() {
             only after you sign in to Ockno and allow it on Ockno&apos;s consent
             screen, which shows the app and what it is asking for. Reading is
             always included; working in the Studio, building forms, building
-            automations and adding to what Ockno knows about your business are
-            separate choices you can leave off.
+            automations, adding to what Ockno knows about your business and
+            creating with Ockno&apos;s AI are separate choices you can leave
+            off.
           </li>
           <li>
             <strong className="text-white">What the app receives:</strong>{" "}Only
@@ -593,6 +594,14 @@ export default function PrivacyPolicy() {
             beside that fact, with the app&apos;s name, and the fact stays as it
             is. Only you or your team can keep a note, accept a suggested
             change, or delete either, on the Brain page.
+          </li>
+          <li>
+            <strong className="text-white">Creating:</strong>{" "}An image,
+            video, voice-over, piece of music or video ad that an app creates is
+            made the same way as when you create in Ockno, uses your AI credits,
+            and is saved in your workspace&apos;s media library marked as made
+            with AI. An app can create only if you added Ockno to the app
+            yourself and left creating ticked.
           </li>
           <li>
             <strong className="text-white">The app&apos;s own handling:</strong>{" "}

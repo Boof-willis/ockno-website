@@ -8,10 +8,12 @@ import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Ockno in Claude and other AI apps | Ockno",
   description:
-    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms, with automations and with what Ockno knows about your business, how to connect, and how to disconnect.",
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms, with automations and with what Ockno knows about your business, what it can create with Ockno's AI, how to connect, and how to disconnect.",
   alternates: { canonical: "/ai-apps" },
 };
 
+/* The address a person adds by hand. It offers every permission on this page, creating included.
+   The connector an AI app's own directory lists is on a host of its own and can't create. */
 const MCP_URL = "https://api.ockno.com/mcp";
 const EMAIL = "hello@ockno.com";
 
@@ -46,8 +48,9 @@ export default function AiApps() {
           reviews and your numbers. If you let it, it can also edit and export
           your video ads in Ockno&apos;s Studio, build forms for your website
           that email you each inquiry, write follow-up automations for you
-          to turn on, and add what you tell it to what Ockno knows about your
-          business.
+          to turn on, add what you tell it to what Ockno knows about your
+          business, and create new images, video and audio with Ockno&apos;s
+          AI.
         </P>
         <P className="mt-4">
           The connection works with any app that supports remote MCP servers,
@@ -165,6 +168,36 @@ export default function AiApps() {
       </section>
 
       <section>
+        <H2>What it can create</H2>
+        <P className="mb-4">
+          Creating is another separate permission you choose when you connect.
+          With it, the app can use Ockno&apos;s AI to:
+        </P>
+        <UL>
+          <li>Make images for your ads, and the other shapes each ad placement needs</li>
+          <li>Make video clips, from a description or from one of your images</li>
+          <li>Record a voice-over, and make music and sound effects</li>
+          <li>Plan a whole video ad and build it in steps you review</li>
+          <li>Use a clone of a person&apos;s face and voice, once that person has recorded their consent</li>
+        </UL>
+        <P className="mt-4">
+          Creating spends your AI credits, the same as creating in Ockno. In
+          Ockno, a screen shows you the price before each creation. A connected
+          app has no such screen, so ticking this permission is your go-ahead:
+          Ockno tells the app to say the price and ask you first, and the app
+          can look up the price before it creates anything. When your
+          plan&apos;s AI credits are used up, Ockno refuses to create more.
+          Everything an app creates is saved in your media library and marked
+          as made with AI.
+        </P>
+        <P className="mt-4">
+          Ockno added from an AI app&apos;s own list of connectors can&apos;t
+          create. To let an app create, add Ockno yourself with the address on
+          this page.
+        </P>
+      </section>
+
+      <section>
         <H2>What it can&apos;t do</H2>
         <UL>
           <li>Send texts, emails or messages to your contacts, or turn on an automation that does</li>
@@ -172,8 +205,8 @@ export default function AiApps() {
           <li>Create, change, start or pause ads, or spend ad money</li>
           <li>Change contacts, pipelines, pages or settings</li>
           <li>Connect or disconnect accounts, or buy phone numbers</li>
-          <li>Generate new images, video, voices or music, or spend AI credits</li>
-          <li>Anything Ockno asks you to confirm before it happens</li>
+          <li>Spend AI credits on anything but creating, and only when you allowed creating</li>
+          <li>Anything else Ockno asks you to confirm before it happens</li>
         </UL>
         <P className="mt-4">
           When you ask for one of these, the app tells you how to do it and
@@ -192,8 +225,8 @@ export default function AiApps() {
         <OL>
           <li>In Claude, open Settings, then Connectors.</li>
           <li>
-            Find Ockno under Browse connectors, or choose Add custom connector,
-            name it Ockno and paste the address above.
+            Choose Add custom connector, name it Ockno and paste the address
+            above.
           </li>
           <li>Choose Connect, sign in to Ockno and pick what Claude may do.</li>
         </OL>
@@ -273,7 +306,7 @@ export default function AiApps() {
         </P>
         <P className="mt-4">
           To change what an app may do, for example to add the Studio, forms,
-          automations or the Brain, connect it again and choose again.
+          automations, the Brain or creating, connect it again and choose again.
         </P>
       </section>
 
