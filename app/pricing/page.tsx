@@ -131,19 +131,8 @@ export default async function PricingPage() {
   const pro = plansForTier(catalog, "pro")[0];
   const max = plansForTier(catalog, "max");
   const custom = plansForTier(catalog, "custom")[0];
-  const included = Array.from(new Set(catalog.plans.find((p) => p.tier === "base")?.features ?? []));
   const groups = groupFees(catalog.fees);
   const qa = faqs(catalog);
-  const defaultModel = catalog.ai_models.find((m) => m.is_default);
-  const otherModels = catalog.ai_models
-    .filter((m) => !m.is_default)
-    .sort((a, b) => a.cost_multiplier - b.cost_multiplier);
-  const images = catalog.generation.filter((g) => g.kind === "image");
-  const videos = catalog.generation.filter((g) => g.kind === "video");
-  const range = (rows: { credits_per_unit: number }[]) => {
-    const v = rows.map((r) => r.credits_per_unit).sort((a, b) => a - b);
-    return v.length === 0 ? null : v[0] === v[v.length - 1] ? credits(v[0]) : `${credits(v[0])} to ${credits(v[v.length - 1])}`;
-  };
   const maxTop = max[max.length - 1];
 
   /* Each plan card signs up with that plan picked, by its catalog key. */
@@ -213,84 +202,16 @@ export default async function PricingPage() {
                 </a>
               </div>
             )}
-          </div>
-        </section>
-
-        {/* Included */}
-        <section className="py-20 md:py-24 border-t border-border">
-          <div className="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-[1fr_1.5fr] gap-10 lg:gap-24">
-            <div>
-              <div className="eyebrow mb-5">Included</div>
-              <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground text-balance">
-                Nothing is held back for a bigger plan.
-              </h2>
-            </div>
-            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 self-center">
-              {[
-                "Your AI marketing team",
-                "Ads on Meta and Google",
-                "Pages, forms and sites",
-                "CRM, pipelines and automations",
-                ...included,
-                "MCP connector for Claude and other AI apps",
-                "As many workspaces as you need",
-              ].map((f) => (
-                <li key={f} className="flex items-center gap-3 text-foreground">
-                  <Icon icon="solar:check-circle-linear" width={18} className="text-primary shrink-0" />
-                  <span>{f}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        {/* Credits */}
-        <section className="py-20 md:py-24 border-t border-border">
-          <div className="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-[1fr_1.5fr] gap-10 lg:gap-24">
-            <div>
-              <div className="eyebrow mb-5">AI credits</div>
-              <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground text-balance">
-                What a credit buys.
-              </h2>
-              <p className="mt-5 text-muted-foreground">
-                Credits reset every billing cycle. When they run out, AI pauses until the cycle renews or
-                you move up a plan. There are no overage charges.
-              </p>
-            </div>
-            <div className="card-elevated divide-y divide-border self-start">
-              {defaultModel && (
-                <div className="flex items-center justify-between gap-4 px-6 py-4">
-                  <span className="text-foreground">Messages to your AI team</span>
-                  <span className="text-muted-foreground text-sm text-right">{defaultModel.label} by default</span>
-                </div>
-              )}
-              {otherModels.map((m) => (
-                <div key={m.label} className="flex items-center justify-between gap-4 px-6 py-4">
-                  <span className="text-foreground">{m.label}</span>
-                  <span className="text-muted-foreground text-sm tabular-nums">
-                    {m.cost_multiplier}&times; the credits of {defaultModel?.label ?? "the default"}
-                  </span>
-                </div>
-              ))}
-              {range(images) && (
-                <div className="flex items-center justify-between gap-4 px-6 py-4">
-                  <span className="text-foreground">Ad image</span>
-                  <span className="text-muted-foreground text-sm tabular-nums">{range(images)} credits each</span>
-                </div>
-              )}
-              {range(videos) && (
-                <div className="flex items-center justify-between gap-4 px-6 py-4">
-                  <span className="text-foreground">Ad video</span>
-                  <span className="text-muted-foreground text-sm tabular-nums">{range(videos)} credits a second</span>
-                </div>
-              )}
-            </div>
+            <p className="mt-8 text-sm text-muted-foreground text-center text-balance max-w-xl mx-auto">
+              Credits reset every billing cycle. When they run out, AI pauses until the cycle renews or
+              you move up a plan. There are no overage charges.
+            </p>
           </div>
         </section>
 
         {/* Pass-through rates */}
         <section className="py-20 md:py-24 border-t border-border">
-          <div className="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-[1fr_1.5fr] gap-10 lg:gap-24">
+          <div className="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             <div>
               <div className="eyebrow mb-5">Pay as you go</div>
               <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground text-balance">
@@ -301,23 +222,44 @@ export default async function PricingPage() {
                 you use.
               </p>
             </div>
-            <div className="space-y-8">
-              {groups.map((g) => (
-                <div key={g.title}>
-                  <h3 className="mb-2 text-sm font-medium text-muted-foreground">{g.title}</h3>
-                  <div className="card-elevated divide-y divide-border">
-                    {g.rows.map((f) => (
-                      <div key={f.key} className="flex items-center justify-between gap-4 px-6 py-3.5">
-                        <span className="text-foreground">{FEE_LABEL[f.key] ?? f.label}</span>
-                        <span className="text-sm tabular-nums text-foreground whitespace-nowrap">
-                          {rate(f.price)} <span className="text-muted-foreground">{feeUnit(f)}</span>
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              ))}
-              <p className="text-xs text-muted-foreground">
+            <div>
+              <div className="card-elevated overflow-hidden py-2">
+                <table className="w-full text-left text-sm">
+                  <caption className="sr-only">Phone number, texting, call and email rates</caption>
+                  <thead className="sr-only">
+                    <tr>
+                      <th scope="col">Group</th>
+                      <th scope="col">Item</th>
+                      <th scope="col">Price</th>
+                    </tr>
+                  </thead>
+                  {groups.map((g) => (
+                    <tbody key={g.title} className="border-t border-border first-of-type:border-t-0">
+                      {g.rows.map((f, i) => (
+                        <tr key={f.key} className={i > 0 ? "border-t border-border/60" : undefined}>
+                          {i === 0 && (
+                            <th
+                              scope="rowgroup"
+                              rowSpan={g.rows.length}
+                              className="hidden md:table-cell lg:hidden xl:table-cell align-top w-[34%] px-4 py-2 font-medium text-muted-foreground whitespace-nowrap"
+                            >
+                              {g.title}
+                            </th>
+                          )}
+                          <td className="pl-4 pr-2 py-2 text-foreground">
+                            {i === 0 && <span className="block md:hidden lg:block xl:hidden mb-0.5 text-xs text-muted-foreground">{g.title}</span>}
+                            {FEE_LABEL[f.key] ?? f.label}
+                          </td>
+                          <td className="pl-2 pr-4 py-2 text-right tabular-nums text-foreground whitespace-nowrap">
+                            {rate(f.price)} <span className="text-muted-foreground">{feeUnit(f)}</span>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  ))}
+                </table>
+              </div>
+              <p className="mt-4 text-xs text-muted-foreground">
                 A text longer than 160 characters is sent as more than one segment. Prices in US dollars.
               </p>
             </div>
