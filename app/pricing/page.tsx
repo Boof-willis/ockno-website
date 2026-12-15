@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Icon from "@/components/ui/Icon";
-import { signupUrl } from "@/lib/links";
+import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 import MaxTierCard from "@/components/pricing/MaxTierCard";
 import { credits, dollars, fetchCatalog, plansForTier, rate, type Catalog, type CatalogFee, type CatalogPlan } from "@/lib/pricing";
 
@@ -136,7 +136,7 @@ export default async function PricingPage() {
   const maxTop = max[max.length - 1];
 
   /* Each plan card signs up with that plan picked, by its catalog key. */
-  const planCta = (plan: CatalogPlan, label: string, variant: "primary" | "ghost") => (
+  const planCta = (plan: CatalogPlan, label: string, variant: "primary" | "ghost") => !SIGNUPS_OPEN ? null : (
     <a
       href={signupUrl(plan.key)}
       className={`btn-lift btn-pill btn-pill-${variant} w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-ring`}
@@ -167,11 +167,13 @@ export default async function PricingPage() {
             <p className="mt-5 text-lg text-muted-foreground max-w-xl mx-auto text-balance">
               Plans differ only in how many AI credits they include. The bigger the plan, the less each credit costs.
             </p>
-            <div className="mt-9 flex justify-center">
-              <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary w-full sm:w-auto focus:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-                Start free
-              </a>
-            </div>
+            {SIGNUPS_OPEN && (
+              <div className="mt-9 flex justify-center">
+                <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary w-full sm:w-auto focus:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                  Start free
+                </a>
+              </div>
+            )}
           </div>
         </section>
 
@@ -292,7 +294,7 @@ export default async function PricingPage() {
         </section>
 
         {/* Close */}
-        <section className="py-24 md:py-28 border-t border-border">
+        {SIGNUPS_OPEN && <section className="py-24 md:py-28 border-t border-border">
           <div className="max-w-[1440px] mx-auto px-6 text-center">
             <h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-foreground text-balance">
               Start with the free trial.
@@ -306,7 +308,7 @@ export default async function PricingPage() {
               </a>
             </div>
           </div>
-        </section>
+        </section>}
       </main>
       <Footer />
     </>

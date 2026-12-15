@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { MenuToggleIcon } from "./ui/menu-toggle-icon";
-import { APP_URL, signupUrl } from "@/lib/links";
+import { APP_URL, SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 
 // Absolute (/#...) so the same links work from /pricing and the other pages, not only home.
 const NAV_LINKS = [
@@ -109,11 +109,11 @@ export default function Nav() {
               (same specificity, declared later in globals.css), which is why
               this pill kept showing in the mobile bar next to the hamburger.
               On phones the CTA lives in the menu below instead. */}
-          <div className="hidden lg:block">
+          {SIGNUPS_OPEN && <div className="hidden lg:block">
             <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary btn-pill-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-page">
               Start free
             </a>
-          </div>
+          </div>}
           <button
             type="button"
             aria-label="Toggle mobile menu"
@@ -151,13 +151,23 @@ export default function Nav() {
                 {link.label}
               </a>
             ))}
-            <a
-              href={signupUrl()}
-              onClick={() => setOpen(false)}
-              className="mt-6 btn-pill btn-pill-primary transition-colors"
-            >
-              Start free
-            </a>
+            {SIGNUPS_OPEN ? (
+              <a
+                href={signupUrl()}
+                onClick={() => setOpen(false)}
+                className="mt-6 btn-pill btn-pill-primary transition-colors"
+              >
+                Start free
+              </a>
+            ) : (
+              <a
+                href={APP_URL}
+                onClick={() => setOpen(false)}
+                className="mt-6 btn-pill btn-pill-primary transition-colors"
+              >
+                Sign in
+              </a>
+            )}
           </div>
         </div>
       )}

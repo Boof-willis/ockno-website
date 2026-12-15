@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import Icon from "../ui/Icon";
-import { signupUrl } from "@/lib/links";
+import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 import MidnightScape from "../MidnightScape";
 
 const ROWS = [
@@ -142,11 +142,13 @@ export default function Compare() {
           depend on your market, offer, and volume.
         </p>
 
-        <div data-reveal className="text-center mt-10">
-          <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-page">
-            Start free
-          </a>
-        </div>
+        {SIGNUPS_OPEN && (
+          <div data-reveal className="text-center mt-10">
+            <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-page">
+              Start free
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -2,7 +2,7 @@ import RotatingWord from "../RotatingWord";
 import { Reveal, RevealCard } from "../motion/Reveal";
 import { HeroScapeBack, HeroScapeFront } from "./HeroScape";
 import Eyebrow from "../Eyebrow";
-import { signupUrl } from "@/lib/links";
+import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 
 const ROTATING = [
   "learns your business.",
@@ -24,7 +24,7 @@ const ROTATING = [
 const EYEBROW_LINES = [
   "Not a tool you operate — a hire that delivers",
   "No retainers. Cancel anytime.",
-  "Start free. No card needed.",
+  ...(SIGNUPS_OPEN ? ["Start free. No card needed."] : []),
 ];
 
 /* Entrance timeline (seconds). Copy leads, the product screenshot follows —
@@ -82,9 +82,11 @@ export default function Hero() {
 
         <Reveal delay={T.cta} className="flex flex-col items-center">
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-            <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-page">
-              Start free
-            </a>
+            {SIGNUPS_OPEN && (
+              <a href={signupUrl()} className="btn-lift btn-pill btn-pill-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-page">
+                Start free
+              </a>
+            )}
             {/* Secondary CTA. On phones it's a bare text button — two stacked
                 pills read as two competing primaries — and from sm up it picks
                 the ghost pill back up. Spelled out in utilities rather than
