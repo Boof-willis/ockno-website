@@ -84,7 +84,7 @@ function faqs(c: Catalog) {
     },
     {
       q: "I installed Ockno from the Shopify App Store. How am I billed?",
-      a: "Your plan and your usage appear on your Shopify bill, at the same prices as on this page, and no card is needed. You approve the plan in Shopify, along with a limit for texts, numbers, email and calls. You only pay for what you use.",
+      a: "Your plan and your usage appear on your Shopify bill, at the same prices as on this page, and no card is needed. You choose Base, Pro or Max and approve the plan in Shopify, along with a limit for texts, numbers, email and calls. You only pay for what you use. The Custom plan is not available on a Shopify bill.",
     },
     {
       q: "Can I change plans?",
