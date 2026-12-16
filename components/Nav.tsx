@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { href: "/#build", label: "How it works" },
   { href: "/#compare", label: "vs Agency" },
   { href: "/#platform", label: "Platform" },
+  { href: "/mcp", label: "MCP" },
   { href: "/pricing", label: "Pricing" },
   { href: "/#faq", label: "FAQ" },
 ];
