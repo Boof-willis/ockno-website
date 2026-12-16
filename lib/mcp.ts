@@ -135,13 +135,32 @@ export const APPS: AiApp[] = [
 
 /** The choices on Ockno's connect screen, in the order the screen lists them. */
 export const PERMISSIONS: { name: string; what: string }[] = [
-  { name: "Read", what: "Your leads, pipeline, follow-up, ads, website, reviews and numbers." },
-  { name: "Studio", what: "Edit and export your video ads. Every change is recorded and can be undone." },
-  { name: "Forms", what: "Build forms for your website that email your team each inquiry." },
-  { name: "Automations", what: "Write follow-up. Anything that messages your contacts is saved switched off." },
-  { name: "Email domain", what: "Start setting up your email sending domain and check when the domain is verified." },
-  { name: "Brain", what: "Add notes and suggest changes to what Ockno knows. You keep or dismiss each one." },
-  { name: "Create", what: "Make images, video, voices, music and sound with Ockno's AI, on your AI credits." },
+  {
+    name: "Read",
+    what: "Read your workspaces, contacts, pipelines, campaigns, reports, media, documents, calendars, invoices and settings",
+  },
+  { name: "Studio", what: "Edit and export video ads in the Studio. Edits can be reversed in the web app." },
+  {
+    name: "Forms",
+    what: "Wire up your existing forms so that submissions create contacts, trigger automations, and feed pipelines.",
+  },
+  {
+    name: "Automations",
+    what: "Create, modify and pause automations. Automations that send communications to contacts stay paused until you approve them in Ockno.",
+  },
+  { name: "Email domain", what: "Add your email sending domain and check the domain's DNS records." },
+  {
+    name: "Brain",
+    what: "Review what Ockno knows about your business, add notes and suggest changes. Changes aren't permanent until you approve them in Ockno.",
+  },
+  {
+    name: "Create",
+    what: "Create images, video, voices, music and whole video ads with Ockno's AI. Each generation uses your Ockno account's usage credits.",
+  },
+  {
+    name: "Ads",
+    what: "Draft campaigns and propose changes to your ads. Changes are not applied in your ad accounts until you approve them in Ockno, except pausing a campaign.",
+  },
 ];
 
 export type Category = "Leads" | "Ads" | "Follow-up" | "Website" | "Video ads" | "Create" | "Brain";
@@ -301,7 +320,7 @@ export const PROMPTS: { category: Category; title: string; prompt: string }[] = 
 export const CANNOT: string[] = [
   "Send texts, emails or messages to your contacts, or turn on an automation that does",
   "Change your website, or publish anything on the website",
-  "Create, change, start or pause ads, or spend ad money",
+  "Change anything in your ad accounts without your approval in Ockno, except pausing a campaign",
   "Change contacts, pipelines, pages or settings",
   "Connect or disconnect accounts, or buy phone numbers",
 ];
@@ -309,6 +328,7 @@ export const CANNOT: string[] = [
 export const CONTROL: string[] = [
   "Every Studio change is listed in the project's editor with the app's name, and you can put the project back.",
   "An automation the app writes is saved switched off until you turn the automation on in Ockno.",
+  "An ad change the app proposes waits on the Campaigns tab until you approve the change in Ockno.",
   "Creating spends your AI credits. Ockno tells the app to say the price and ask you first.",
   "Disconnecting an app in Ockno ends the connection at once.",
 ];
