@@ -8,7 +8,7 @@ import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Ockno in Claude and other AI apps | Ockno",
   description:
-    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms, with automations and with what Ockno knows about your business, what it can create with Ockno's AI, how to connect, and how to disconnect.",
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms, with automations, with your email domain, with what Ockno knows about your business and with ads, what it can create with Ockno's AI, how to connect, and how to disconnect.",
   alternates: { canonical: "/ai-apps" },
 };
 
@@ -48,9 +48,10 @@ export default function AiApps() {
           reviews and your numbers. If you let it, it can also edit and export
           your video ads in Ockno&apos;s Studio, build forms for your website
           that email you each inquiry, write follow-up automations for you
-          to turn on, add what you tell it to what Ockno knows about your
-          business, and create new images, video and audio with Ockno&apos;s
-          AI.
+          to turn on, start setting up your email sending domain, add what you
+          tell it to what Ockno knows about your business, draft ads and
+          propose ad changes for you to approve, and create new images, video
+          and audio with Ockno&apos;s AI.
         </P>
         <P className="mt-4">
           The connection works with any app that supports remote MCP servers,
@@ -92,12 +93,14 @@ export default function AiApps() {
           <li>Look at the footage in your media library and at a cut as it will export</li>
           <li>Start a video project, or copy one to make a variation</li>
           <li>Edit a cut: order and trim clips, add captions and graphics, tighten pauses, cut to the music</li>
+          <li>Write a project&apos;s brief, add files to a project and arrange the project&apos;s plan board</li>
           <li>Export a finished video to your media library</li>
         </UL>
         <P className="mt-4">
-          Every change it makes is listed under Changes in that project&apos;s
-          editor, marked with the app that made it, and you can put the project
-          back to how it was before any of them.
+          Every edit to a cut is listed under Changes in that project&apos;s
+          editor, marked with the app that made the edit, and you can put the
+          project back to how the project was before any edit. A change to a
+          project&apos;s brief, files or plan board is not listed under Changes.
         </P>
       </section>
 
@@ -144,6 +147,25 @@ export default function AiApps() {
       </section>
 
       <section>
+        <H2>What it can do with your email domain</H2>
+        <P className="mb-4">
+          Setting up your email sending domain is another separate permission
+          you choose when you connect. With the email domain permission, the
+          app can:
+        </P>
+        <UL>
+          <li>Add the domain your business sends email from</li>
+          <li>Give you the DNS records to create at your domain&apos;s provider</li>
+          <li>Check whether the domain is verified</li>
+        </UL>
+        <P className="mt-4">
+          The app can&apos;t create the DNS records, remove a domain or send
+          email. Nothing is sent from the domain until you create the records
+          and the domain is verified.
+        </P>
+      </section>
+
+      <section>
         <H2>What it can do with what Ockno knows</H2>
         <P className="mb-4">
           Ockno keeps what it knows about your business in one place, the
@@ -164,6 +186,29 @@ export default function AiApps() {
           the change, also on the Brain page. The app can&apos;t keep a note
           for you, delete a fact, or choose which facts your website visitors
           are told.
+        </P>
+      </section>
+
+      <section>
+        <H2>What it can do with ads</H2>
+        <P className="mb-4">
+          Working on ads is another separate permission you choose when you
+          connect. With the ads permission, the app can:
+        </P>
+        <UL>
+          <li>Draft a Meta or Google campaign in Ockno: the audience, budget, ads and keywords</li>
+          <li>Check a draft for gaps, and ask Meta or Google whether the draft would be accepted</li>
+          <li>Ask you to review a draft</li>
+          <li>Propose a change to a running campaign: the budget, audience, ads or keywords, or turning the campaign on</li>
+          <li>Pause a campaign</li>
+        </UL>
+        <P className="mt-4">
+          A draft is built in your ad account only after you approve the build
+          in Ockno, and a campaign Ockno builds starts paused. A proposed
+          change waits under Waiting for your approval on the Campaigns tab,
+          and nothing changes in your ad account until you approve the change.
+          Pausing is the one thing the app does at once, because pausing only
+          stops spending.
         </P>
       </section>
 
@@ -202,7 +247,7 @@ export default function AiApps() {
         <UL>
           <li>Send texts, emails or messages to your contacts, or turn on an automation that does</li>
           <li>Change your website, or publish anything on it</li>
-          <li>Create, change, start or pause ads, or spend ad money</li>
+          <li>Change anything in your ad accounts without your approval in Ockno, except pausing a campaign</li>
           <li>Change contacts, pipelines, pages or settings</li>
           <li>Connect or disconnect accounts, or buy phone numbers</li>
           <li>Spend AI credits on anything but creating, and only when you allowed creating</li>
@@ -273,6 +318,7 @@ export default function AiApps() {
           <li>Tighten the pauses in my newest video ad, add captions and export it.</li>
           <li>Build a contact form for my website and email me every inquiry.</li>
           <li>Write a follow-up that texts a new lead after five minutes, for me to check and turn on.</li>
+          <li>Draft a Meta campaign for my spring offer, for me to review.</li>
         </UL>
       </section>
 
@@ -306,7 +352,8 @@ export default function AiApps() {
         </P>
         <P className="mt-4">
           To change what an app may do, for example to add the Studio, forms,
-          automations, the Brain or creating, connect it again and choose again.
+          automations, your email domain, the Brain, ads or creating, connect it
+          again and choose again.
         </P>
       </section>
 

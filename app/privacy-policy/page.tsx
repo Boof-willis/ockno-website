@@ -542,9 +542,9 @@ export default function PrivacyPolicy() {
             only after you sign in to Ockno and allow it on Ockno&apos;s consent
             screen, which shows the app and what it is asking for. Reading is
             always included; working in the Studio, building forms, building
-            automations, adding to what Ockno knows about your business and
-            creating with Ockno&apos;s AI are separate choices you can leave
-            off.
+            automations, setting up your email sending domain, adding to what
+            Ockno knows about your business, working on ads and creating with
+            Ockno&apos;s AI are separate choices you can leave off.
           </li>
           <li>
             <strong className="text-white">What the app receives:</strong>{" "}Only
@@ -565,10 +565,12 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong className="text-white">Changes in the Studio:</strong>{" "}Every
-            change an app makes to a video project is recorded in that
+            edit an app makes to a video project&apos;s cut is recorded in that
             project&apos;s list of changes with the app&apos;s name, and can be
-            undone there. Pictures made for the app to look at, such as stills
-            from your footage, are stored with your workspace&apos;s files.
+            undone there. A change an app makes to a project&apos;s brief, files
+            or plan board, or to a media file&apos;s labels, is saved without an
+            entry in that list. Pictures made for the app to look at, such as
+            stills from your footage, are stored with your workspace&apos;s files.
           </li>
           <li>
             <strong className="text-white">Forms:</strong>{" "}A form an app builds is
@@ -587,6 +589,13 @@ export default function PrivacyPolicy() {
             app&apos;s name.
           </li>
           <li>
+            <strong className="text-white">Email domain:</strong>{" "}A sending
+            domain an app adds is registered with Ockno and saved in your
+            workspace. No email is sent from the domain until you create the DNS
+            records and the domain is verified. An app can&apos;t create DNS
+            records, remove a domain or send email.
+          </li>
+          <li>
             <strong className="text-white">What Ockno knows about your
             business:</strong>{" "}Something an app adds is saved in your
             workspace as a note, with the app&apos;s name, and is not shown to
@@ -594,6 +603,17 @@ export default function PrivacyPolicy() {
             beside that fact, with the app&apos;s name, and the fact stays as it
             is. Only you or your team can keep a note, accept a suggested
             change, or delete either, on the Brain page.
+          </li>
+          <li>
+            <strong className="text-white">Ads:</strong>{" "}A campaign an app
+            drafts is saved in your workspace as a draft. When an app checks a
+            draft, Ockno sends the draft&apos;s settings to Meta or Google to be
+            checked, and nothing is created in your ad account. A change an app
+            proposes is saved with the app&apos;s name and the app&apos;s
+            reason, and is applied in your ad account only after a person on
+            your team approves the change in Ockno. Ockno records who approved
+            or dismissed each change. An app can pause a running campaign
+            without approval.
           </li>
           <li>
             <strong className="text-white">Creating:</strong>{" "}An image,
