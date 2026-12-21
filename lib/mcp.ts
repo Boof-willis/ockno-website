@@ -161,6 +161,10 @@ export const PERMISSIONS: { name: string; what: string }[] = [
     name: "Ads",
     what: "Draft campaigns and propose changes to your ads. Changes are not applied in your ad accounts until you approve them in Ockno, except pausing a campaign.",
   },
+  {
+    name: "Contacts",
+    what: "Create and modify contacts, opportunities and tasks. Active automations and conversion tracking respond to these changes as usual. Contacts, opportunities and tasks can't be deleted.",
+  },
 ];
 
 export type Category = "Leads" | "Ads" | "Follow-up" | "Website" | "Video ads" | "Create" | "Brain";
@@ -318,10 +322,11 @@ export const PROMPTS: { category: Category; title: string; prompt: string }[] = 
 
 /** What a connected app is refused, whatever was ticked. The same list as /ai-apps. */
 export const CANNOT: string[] = [
-  "Send texts, emails or messages to your contacts, or turn on an automation that does",
+  "Send texts, emails or messages to your contacts, or turn on an automation that does. An automation you turned on still runs when the app adds or updates a contact.",
   "Change your website, or publish anything on the website",
   "Change anything in your ad accounts without your approval in Ockno, except pausing a campaign",
-  "Change contacts, pipelines, pages or settings",
+  "Delete contacts, opportunities or tasks",
+  "Change a pipeline's stages, pages or settings",
   "Connect or disconnect accounts, or buy phone numbers",
 ];
 

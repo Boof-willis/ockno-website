@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalShell title="Privacy Policy" lastUpdated="December 2, 2026">
+    <LegalShell title="Privacy Policy" lastUpdated="December 21, 2026">
       <section>
         <H2>Introduction</H2>
         <P>
@@ -543,8 +543,9 @@ export default function PrivacyPolicy() {
             screen, which shows the app and what it is asking for. Reading is
             always included; working in the Studio, building forms, building
             automations, setting up your email sending domain, adding to what
-            Ockno knows about your business, working on ads and creating with
-            Ockno&apos;s AI are separate choices you can leave off.
+            Ockno knows about your business, working on ads, updating contacts,
+            opportunities and tasks, and creating with Ockno&apos;s AI are
+            separate choices you can leave off.
           </li>
           <li>
             <strong className="text-white">What the app receives:</strong>{" "}Only
@@ -614,6 +615,19 @@ export default function PrivacyPolicy() {
             your team approves the change in Ockno. Ockno records who approved
             or dismissed each change. An app can pause a running campaign
             without approval.
+          </li>
+          <li>
+            <strong className="text-white">Contacts, opportunities and
+            tasks:</strong>{" "}A contact, opportunity, task or note an app adds
+            or changes is saved in your workspace at once. A contact an app
+            adds records the app&apos;s name as the contact&apos;s source, and
+            what a change adds to a contact&apos;s timeline names the app. Your
+            workspace responds the same way as when a person on your team makes
+            the change: an automation that is on can start, and a stage
+            connected to an ad platform reports the stage&apos;s conversion to
+            that platform. An app can&apos;t delete a contact, an opportunity
+            or a task, and connected apps can add at most 200 contacts to one
+            business a day.
           </li>
           <li>
             <strong className="text-white">Creating:</strong>{" "}An image,
