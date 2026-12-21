@@ -93,14 +93,14 @@ export default function AiApps() {
           <li>Look at the footage in your media library and at a cut as it will export</li>
           <li>Start a video project, or copy one to make a variation</li>
           <li>Edit a cut: order and trim clips, add captions and graphics, tighten pauses, cut to the music</li>
-          <li>Write a project&apos;s brief, add files to a project and arrange the project&apos;s plan board</li>
+          <li>Add files to a project, and put files and notes on the project&apos;s plan board</li>
           <li>Export a finished video to your media library</li>
         </UL>
         <P className="mt-4">
           Every edit to a cut is listed under Changes in that project&apos;s
           editor, marked with the app that made the edit, and you can put the
           project back to how the project was before any edit. A change to a
-          project&apos;s brief, files or plan board is not listed under Changes.
+          project&apos;s files or plan board is not listed under Changes.
         </P>
       </section>
 
@@ -213,6 +213,31 @@ export default function AiApps() {
       </section>
 
       <section>
+        <H2>What it can do with contacts, opportunities and tasks</H2>
+        <P className="mb-4">
+          Updating contacts, opportunities and tasks is another separate
+          permission you choose when you connect. With the contacts permission,
+          the app can:
+        </P>
+        <UL>
+          <li>Add a contact, and change a contact&apos;s details and custom fields</li>
+          <li>Add a note to a contact&apos;s timeline</li>
+          <li>Add an opportunity for a contact, move an opportunity to another stage, and mark an opportunity won or lost</li>
+          <li>Add a task, change a task, assign a task to a teammate, and mark a task done</li>
+        </UL>
+        <P className="mt-4">
+          These changes are saved at once, with no approval step in Ockno.
+          Ockno responds the same way Ockno responds when you make the change
+          yourself: an automation that is on can start and message the contact,
+          and a stage connected to an ad platform reports the stage&apos;s
+          conversion. The app can&apos;t undo a reported conversion. A contact
+          the app adds shows the app&apos;s name as the contact&apos;s source.
+          The app can&apos;t delete a contact, an opportunity or a task, and
+          can&apos;t change a contact&apos;s tags.
+        </P>
+      </section>
+
+      <section>
         <H2>What it can create</H2>
         <P className="mb-4">
           Creating is another separate permission you choose when you connect.
@@ -222,6 +247,7 @@ export default function AiApps() {
           <li>Make images for your ads, and the other shapes each ad placement needs</li>
           <li>Make video clips, from a description or from one of your images</li>
           <li>Record a voice-over, and make music and sound effects</li>
+          <li>Write a video project&apos;s brief, start a new video ad to replace a losing ad, and reorder a storyboard&apos;s shots</li>
           <li>Plan a whole video ad and build it in steps you review</li>
           <li>Use a clone of a person&apos;s face and voice, once that person has recorded their consent</li>
         </UL>
@@ -245,13 +271,14 @@ export default function AiApps() {
       <section>
         <H2>What it can&apos;t do</H2>
         <UL>
-          <li>Send texts, emails or messages to your contacts, or turn on an automation that does</li>
+          <li>Send texts, emails or messages to your contacts, or turn on an automation that does. An automation you turned on still runs when the app adds or updates a contact.</li>
           <li>Change your website, or publish anything on it</li>
           <li>Change anything in your ad accounts without your approval in Ockno, except pausing a campaign</li>
-          <li>Change contacts, pipelines, pages or settings</li>
+          <li>Delete contacts, opportunities or tasks</li>
+          <li>Change a pipeline&apos;s stages, pages or settings</li>
           <li>Connect or disconnect accounts, or buy phone numbers</li>
           <li>Spend AI credits on anything but creating, and only when you allowed creating</li>
-          <li>Anything else Ockno asks you to confirm before it happens</li>
+          <li>Anything outside the permissions you chose when you connected</li>
         </UL>
         <P className="mt-4">
           When you ask for one of these, the app tells you how to do it and
