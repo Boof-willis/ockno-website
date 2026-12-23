@@ -8,7 +8,7 @@ import LegalShell, { H2, H3, P, UL, A } from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Ockno in Claude and other AI apps | Ockno",
   description:
-    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read, what it can do in the Studio, with forms, with automations, with your email domain, with what Ockno knows about your business and with ads, what it can create with Ockno's AI, how to connect, and how to disconnect.",
+    "Connect Ockno to Claude, ChatGPT, Cursor, Claude Code or Antigravity: what an AI app can read and do in Ockno, what it can't do, how to connect, and how to disconnect.",
   alternates: { canonical: "/ai-apps" },
 };
 
@@ -45,13 +45,11 @@ export default function AiApps() {
           Connect Ockno to the AI app you already use, and ask it about your
           business in your own words. It reads your Ockno the way you see it:
           your leads and pipeline, your follow-up, your ads, your website, your
-          reviews and your numbers. If you let it, it can also edit and export
-          your video ads in Ockno&apos;s Studio, build forms for your website
-          that email you each inquiry, write follow-up automations for you
-          to turn on, start setting up your email sending domain, add what you
-          tell it to what Ockno knows about your business, draft ads and
-          propose ad changes for you to approve, and create new images, video
-          and audio with Ockno&apos;s AI.
+          reviews and your numbers. You can also let the app work in Ockno: edit
+          video ads, build forms, write automations, draft ads, update contacts
+          and tasks, answer messages, write documents, add files, set up your
+          email domain and phone number, and create images, video and audio. You
+          choose each permission when you connect.
         </P>
         <P className="mt-4">
           The connection works with any app that supports remote MCP servers,
@@ -147,21 +145,25 @@ export default function AiApps() {
       </section>
 
       <section>
-        <H2>What it can do with your email domain</H2>
+        <H2>What it can do with your email domain, phone numbers and texting registration</H2>
         <P className="mb-4">
-          Setting up your email sending domain is another separate permission
-          you choose when you connect. With the email domain permission, the
-          app can:
+          Setting up your email domain, phone numbers and texting registration
+          is another separate permission you choose when you connect. With this
+          permission, the app can:
         </P>
         <UL>
           <li>Add the domain your business sends email from</li>
-          <li>Give you the DNS records to create at your domain&apos;s provider</li>
-          <li>Check whether the domain is verified</li>
+          <li>Give you the DNS records to create at your domain&apos;s provider, and check whether the domain is verified</li>
+          <li>Search for a phone number and propose it</li>
+          <li>Fill in the registration US mobile carriers require before a business can text</li>
+          <li>Ask you to review the registration</li>
         </UL>
         <P className="mt-4">
-          The app can&apos;t create the DNS records, remove a domain or send
-          email. Nothing is sent from the domain until you create the records
-          and the domain is verified.
+          The app can&apos;t create the DNS records or remove a domain, and
+          nothing is sent from the domain until you create the records and the
+          domain is verified. The app can&apos;t buy a phone number or submit
+          the registration. You do both on the Phone Numbers page in Ockno,
+          where you see the price first.
         </P>
       </section>
 
@@ -238,6 +240,95 @@ export default function AiApps() {
       </section>
 
       <section>
+        <H2>What it can do with new events</H2>
+        <P className="mb-4">
+          Checking for new events is another separate permission you choose when
+          you connect. With this permission, the app can:
+        </P>
+        <UL>
+          <li>Set up a doorbell for a business, which holds the kinds of event you ask for, such as a new contact, a missed call, a booking or a payment</li>
+          <li>Read the events that came in since the app last checked</li>
+          <li>Change which events the doorbell holds, or remove the doorbell</li>
+        </UL>
+        <P className="mt-4">
+          Ockno can&apos;t start the app when something happens. The app checks
+          the doorbell when you ask, or on a schedule if your AI app can run
+          one. An event for a text or direct message says who wrote and when,
+          without the words of the message. Events wait for up to 30 days. You
+          can see and remove a doorbell in Connected Apps or on the Webhooks
+          page in Ockno.
+        </P>
+      </section>
+
+      <section>
+        <H2>What it can do in your Inbox</H2>
+        <P className="mb-4">
+          Reading, drafting and sending messages from your Inbox is another
+          separate permission you choose when you connect. With this permission,
+          the app can:
+        </P>
+        <UL>
+          <li>Read your conversations with contacts: texts, emails, website chats, Messenger, Instagram and WhatsApp</li>
+          <li>Write a reply, or a new text or email to a contact, and save the message as a draft</li>
+          <li>Change or discard a draft the app wrote</li>
+          <li>Send a draft the app wrote</li>
+        </UL>
+        <P className="mt-4">
+          A draft waits in the conversation in your Inbox, where you can read
+          it, change it, send it or discard it. A message the app sends goes out
+          as if you had sent it from Ockno. The same rules apply: a contact who
+          opted out of texts isn&apos;t texted, and Messenger, Instagram and
+          WhatsApp take a reply only within 24 hours of the person&apos;s last
+          message. The app sends each draft to one person and can send up to 20
+          an hour for each business. The app can&apos;t open photos or files in
+          a conversation.
+        </P>
+      </section>
+
+      <section>
+        <H2>What it can do with documents</H2>
+        <P className="mb-4">
+          Reading, drafting and sending documents for signature is another
+          separate permission you choose when you connect. With this permission,
+          the app can:
+        </P>
+        <UL>
+          <li>Read the full text of a document</li>
+          <li>Write a quote, proposal, contract or template as a draft, or copy a document into a new draft</li>
+          <li>Turn a PDF from your Files library into a draft, and place the signature and date fields on its pages</li>
+          <li>Change a draft, including one you wrote</li>
+          <li>Send a document the app wrote to its signers, and remind signers who haven&apos;t signed</li>
+        </UL>
+        <P className="mt-4">
+          A draft the app writes waits on the Documents page, marked with the
+          app&apos;s name. A document the app sends goes out as if you had sent
+          it from Ockno, and is locked once it is sent. A document that bills
+          the customer when it is signed is sent only by you, so you see the
+          amount first. A template is used only after you mark the template
+          ready. The app can&apos;t delete or void a document.
+        </P>
+      </section>
+
+      <section>
+        <H2>What it can do with files</H2>
+        <P className="mb-4">
+          Adding files is another separate permission you choose when you
+          connect. With this permission, the app can:
+        </P>
+        <UL>
+          <li>Save something the app wrote, such as a brief, a list or a table, as a file</li>
+          <li>Add a file from a public web link</li>
+          <li>Add a file you give the app, if your AI app can upload files</li>
+        </UL>
+        <P className="mt-4">
+          Files go to your Files library, the same as files you upload
+          yourself. The library takes images, video, audio, PDFs and text
+          files. A web link has to open the file itself, without a sign-in. The
+          app can&apos;t delete, rename or move files.
+        </P>
+      </section>
+
+      <section>
         <H2>What it can create</H2>
         <P className="mb-4">
           Creating is another separate permission you choose when you connect.
@@ -271,14 +362,14 @@ export default function AiApps() {
       <section>
         <H2>What it can&apos;t do</H2>
         <UL>
-          <li>Send texts, emails or messages to your contacts, or turn on an automation that does. An automation you turned on still runs when the app adds or updates a contact.</li>
+          <li>Message your contacts, unless you allow the Inbox or documents permission</li>
+          <li>Turn on an automation that messages your contacts. An automation you turned on still runs when the app adds or updates a contact.</li>
           <li>Change your website, or publish anything on it</li>
-          <li>Change anything in your ad accounts without your approval in Ockno, except pausing a campaign</li>
-          <li>Delete contacts, opportunities or tasks</li>
+          <li>Modify campaigns in your ad accounts without your approval in Ockno, except pausing campaigns</li>
+          <li>Delete contacts, opportunities, tasks, documents or files</li>
           <li>Change a pipeline&apos;s stages, pages or settings</li>
-          <li>Connect or disconnect accounts, or buy phone numbers</li>
-          <li>Spend AI credits on anything but creating, and only when you allowed creating</li>
-          <li>Anything outside the permissions you chose when you connected</li>
+          <li>Connect or disconnect accounts</li>
+          <li>Spend anything but your AI credits, texts or emails unless you approve the charge in Ockno</li>
         </UL>
         <P className="mt-4">
           When you ask for one of these, the app tells you how to do it and
@@ -378,9 +469,7 @@ export default function AiApps() {
           the app itself.
         </P>
         <P className="mt-4">
-          To change what an app may do, for example to add the Studio, forms,
-          automations, your email domain, the Brain, ads or creating, connect it
-          again and choose again.
+          To change what an app may do, connect the app again and choose again.
         </P>
       </section>
 
