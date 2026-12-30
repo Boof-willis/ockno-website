@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalShell title="Privacy Policy" lastUpdated="December 21, 2026">
+    <LegalShell title="Privacy Policy" lastUpdated="December 30, 2026">
       <section>
         <H2>Introduction</H2>
         <P>
@@ -158,9 +158,10 @@ export default function PrivacyPolicy() {
             use Ockno&apos;s AI features, your request and the parts of your
             account needed to answer it are sent to our AI model providers:
             Anthropic, OpenAI, and Google for the assistant, fal.ai for images and
-            video you ask it to create, and Voyage AI for searching the business
-            knowledge saved in your workspace. Anthropic, OpenAI, and Google do
-            not use data sent through their APIs to train their models.
+            video you ask it to create, and Amazon Web Services for searching the
+            business knowledge saved in your workspace. Anthropic, OpenAI,
+            Google, and Amazon Web Services do not use data sent through their
+            APIs to train their models.
           </li>
           <li>
             <strong className="text-white">With AI Apps You Connect:</strong>{" "}
@@ -326,8 +327,12 @@ export default function PrivacyPolicy() {
           When you connect Google Calendar for booking, Ockno reads your list of
           calendars and your free/busy availability to offer open times, and
           creates, updates, and cancels the booking events that are scheduled
-          through Ockno, including Google Meet links for those events. We do not
-          read the details of events that were not created through Ockno.
+          through Ockno, including Google Meet links for those events. For
+          events that were not created through Ockno, we do not read the name,
+          description, place or guests. If you take appointments on a calendar
+          with double booking turned on, Ockno asks you first, and only after
+          you agree reads when those events start and end and whether they count
+          as busy.
         </P>
 
         <H3>Google Drive</H3>

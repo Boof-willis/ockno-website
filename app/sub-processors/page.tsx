@@ -55,10 +55,10 @@ const AI: Row[] = [
     location: "United States",
   },
   {
-    name: "Voyage AI",
+    name: "Amazon Web Services",
     purpose: "Search over the business knowledge saved in a workspace",
     data: "Text from the workspace's saved business knowledge and the searches run against it",
-    location: "United States",
+    location: "United States (Oregon)",
   },
 ];
 
@@ -127,7 +127,7 @@ function Table({ rows }: { rows: Row[] }) {
 
 export default function SubProcessors() {
   return (
-    <LegalShell title="Sub-processors" lastUpdated="October 31, 2026">
+    <LegalShell title="Sub-processors" lastUpdated="December 30, 2026">
       <section>
         <H2>Overview</H2>
         <P>
@@ -160,8 +160,8 @@ export default function SubProcessors() {
           language models from the providers below. A request includes the
           question, the conversation it belongs to, and the parts of your account
           needed to answer it, such as campaign metrics or contact records you
-          ask about. Anthropic, OpenAI, and Google do not use data sent through
-          their APIs to train their models.
+          ask about. Anthropic, OpenAI, Google, and Amazon Web Services do not
+          use data sent through their APIs to train their models.
         </P>
         <Table rows={AI} />
       </section>
