@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalShell title="Privacy Policy" lastUpdated="December 21, 2026">
+    <LegalShell title="Privacy Policy" lastUpdated="December 30, 2026">
       <section>
         <H2>Introduction</H2>
         <P>
@@ -158,9 +158,10 @@ export default function PrivacyPolicy() {
             use Ockno&apos;s AI features, your request and the parts of your
             account needed to answer it are sent to our AI model providers:
             Anthropic, OpenAI, and Google for the assistant, fal.ai for images and
-            video you ask it to create, and Voyage AI for searching the business
-            knowledge saved in your workspace. Anthropic, OpenAI, and Google do
-            not use data sent through their APIs to train their models.
+            video you ask it to create, and Amazon Web Services for searching the
+            business knowledge saved in your workspace. Anthropic, OpenAI,
+            Google, and Amazon Web Services do not use data sent through their
+            APIs to train their models.
           </li>
           <li>
             <strong className="text-white">With AI Apps You Connect:</strong>{" "}
@@ -326,8 +327,12 @@ export default function PrivacyPolicy() {
           When you connect Google Calendar for booking, Ockno reads your list of
           calendars and your free/busy availability to offer open times, and
           creates, updates, and cancels the booking events that are scheduled
-          through Ockno, including Google Meet links for those events. We do not
-          read the details of events that were not created through Ockno.
+          through Ockno, including Google Meet links for those events. For
+          events that were not created through Ockno, we do not read the name,
+          description, place or guests. If you take appointments on a calendar
+          with double booking turned on, Ockno asks you first, and only after
+          you agree reads when those events start and end and whether they count
+          as busy.
         </P>
 
         <H3>Google Drive</H3>
@@ -541,11 +546,14 @@ export default function PrivacyPolicy() {
             <strong className="text-white">You choose:</strong>{" "}An app connects
             only after you sign in to Ockno and allow it on Ockno&apos;s consent
             screen, which shows the app and what it is asking for. Reading is
-            always included; working in the Studio, building forms, building
-            automations, setting up your email sending domain, adding to what
-            Ockno knows about your business, working on ads, updating contacts,
-            opportunities and tasks, and creating with Ockno&apos;s AI are
-            separate choices you can leave off.
+            always included. These are separate choices you can leave off:
+            working in the Studio; building forms; building automations; setting
+            up your email domain, phone numbers and texting registration; adding
+            to what Ockno knows about your business; working on ads; updating
+            contacts, opportunities and tasks; checking for new events; reading,
+            drafting and sending messages from your Inbox; drafting and sending
+            documents for signature; adding files; and creating with
+            Ockno&apos;s AI.
           </li>
           <li>
             <strong className="text-white">What the app receives:</strong>{" "}Only
@@ -594,7 +602,8 @@ export default function PrivacyPolicy() {
             domain an app adds is registered with Ockno and saved in your
             workspace. No email is sent from the domain until you create the DNS
             records and the domain is verified. An app can&apos;t create DNS
-            records, remove a domain or send email.
+            records or remove a domain. Sending email from the Inbox is a
+            separate permission, described under Inbox below.
           </li>
           <li>
             <strong className="text-white">What Ockno knows about your
@@ -628,6 +637,76 @@ export default function PrivacyPolicy() {
             that platform. An app can&apos;t delete a contact, an opportunity
             or a task, and connected apps can add at most 200 contacts to one
             business a day.
+          </li>
+          <li>
+            <strong className="text-white">New events:</strong>{" "}An app can
+            set up a doorbell, which holds the kinds of event the app picks,
+            such as a new contact, a missed call, a booking or a payment, until
+            the app reads them. A held event can include personal information
+            about the contact, such as a name, phone number and email address.
+            The words of an incoming text or direct message are left out. Ockno
+            deletes a held event when the app marks the event as read, or after
+            30 days if the app does not. You can see and remove an app&apos;s
+            doorbell in Connected Apps or on the workspace&apos;s Webhooks page,
+            and removing a doorbell deletes the events it holds.
+          </li>
+          <li>
+            <strong className="text-white">Inbox:</strong>{" "}If you allow it,
+            an app can read your workspace&apos;s conversations with your
+            contacts, including the words of texts, emails, direct messages and
+            website chats, limited to the conversations your Ockno account can
+            see. The app is told that a photo or file is attached but does not
+            receive the photo or file. A message an app writes is saved in the
+            conversation as a draft with the app&apos;s name, and sending a
+            draft is a separate step that a person on your team or the app can
+            take. An app can send only drafts it wrote. A message an app sends
+            goes to the contact from your business&apos;s own number, email
+            address or social account, is recorded as sent by the person who
+            connected the app, and carries no mark that an app sent it. A draft
+            that nobody sends is deleted after 30 days.
+          </li>
+          <li>
+            <strong className="text-white">Documents:</strong>{" "}If you allow
+            it, an app can read the full text of the documents your Ockno
+            account can open, write new drafts, and change drafts, including
+            drafts a person wrote. A draft an app writes is saved in your
+            workspace marked with the app&apos;s name. An app can send only a
+            document it wrote. The signers then get an email from your business
+            with a link to sign, the document is recorded as sent by the person
+            who connected the app, and nothing on the sent document names the
+            app. Only a person can send a document that bills the customer when
+            it is signed, or mark a template ready to use. An app can&apos;t
+            delete or void a document. When an app asks Ockno to find the
+            signature lines in a PDF, pictures of the pages are sent to one of
+            the AI model providers listed under How We Share Your Information.
+          </li>
+          <li>
+            <strong className="text-white">Files:</strong>{" "}An app can add a
+            file to your workspace&apos;s media library: text the app wrote, a
+            file you gave the app, or a file at a public web link, which Ockno
+            fetches and copies. A file an app adds is treated like one you
+            upload yourself, and nothing in the library marks the file as added
+            by an app. As with your own uploads, images and video are described
+            automatically by one of the AI model providers listed under How We
+            Share Your Information, and speech in video and audio is transcribed
+            by Amazon Web Services. Every file in the library has its own web
+            address, and anyone who has that address can open the file without
+            signing in. An app can&apos;t delete, rename or move files.
+          </li>
+          <li>
+            <strong className="text-white">Phone numbers and texting
+            registration:</strong>{" "}An app can search for a phone number and
+            propose it, and can fill in the registration US mobile carriers
+            require before a business can text. A number is bought, and the
+            registration is submitted, only when a person on your team does so
+            in Ockno, where the price is shown first. The registration&apos;s
+            answers are saved in your workspace, and business details such as
+            the legal name, address and EIN (tax ID) are also saved to your
+            business profile. If you give an app your EIN, the app can enter it,
+            and Ockno then tells apps only whether the EIN is filled in, never
+            the number. When you submit the registration, its answers, including
+            the EIN, go to Twilio, which passes them to the registry and
+            carriers that approve business texting.
           </li>
           <li>
             <strong className="text-white">Creating:</strong>{" "}An image,

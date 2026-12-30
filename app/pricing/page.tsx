@@ -88,7 +88,7 @@ function faqs(c: Catalog) {
     },
     {
       q: "Can I change plans?",
-      a: "Anytime. Moving up applies right away and charges the difference for the rest of the month. Moving down keeps your current credits until your plan renews.",
+      a: "Anytime. Moving up starts a new cycle right away, and you pay the new price less the unused days of your current plan. Moving down keeps your current credits until your plan renews.",
     },
     {
       q: "What if a payment fails?",
