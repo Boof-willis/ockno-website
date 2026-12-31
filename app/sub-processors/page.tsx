@@ -27,6 +27,12 @@ const INFRASTRUCTURE: Row[] = [
     data: "Domain names and page traffic metadata",
     location: "Global edge network",
   },
+  {
+    name: "GitHub",
+    purpose: "Storing a copy of the websites made in Ockno, in private repositories",
+    data: "Website pages and files, the names of the website and the workspace, and tracking IDs",
+    location: "United States and other countries where GitHub operates",
+  },
 ];
 
 const AI: Row[] = [
@@ -52,6 +58,12 @@ const AI: Row[] = [
     name: "fal.ai",
     purpose: "Image and video generation for ad creatives",
     data: "Ad images, prompts, and brand assets you choose to generate from",
+    location: "United States",
+  },
+  {
+    name: "HeyGen",
+    purpose: "Making clones of a person's likeness and voice, and the clips and voice-overs made with a clone",
+    data: "The videos and voice recordings a clone is made from, the clone's name, the person's recorded consent, and the scripts, voice-overs and directions for clips",
     location: "United States",
   },
   {
@@ -92,9 +104,21 @@ const OTHER: Row[] = [
   },
   {
     name: "DataForSEO",
-    purpose: "Search volume and keyword data",
-    data: "Keyword queries. No personal data",
-    location: "United States",
+    purpose: "Keyword research, web and Google Maps searches, Google listings and reviews, and website checks",
+    data: "Keywords and searches, and the names, website addresses and Google listings of a business and its competitors",
+    location: "Estonia, Germany and the United States",
+  },
+  {
+    name: "ScrapeCreators",
+    purpose: "Looking up ads in Meta's public Ad Library",
+    data: "Competitor names and ad search words",
+    location: "United States (company location)",
+  },
+  {
+    name: "Google Maps and PageSpeed Insights",
+    purpose: "Maps, finding places and addresses, and website speed checks",
+    data: "Places and addresses in a business's service area, web addresses to check, and the IP address and browser of a person who opens a map",
+    location: "Google's servers worldwide",
   },
 ];
 
@@ -133,11 +157,9 @@ export default function SubProcessors() {
         <P>
           Ockno uses a small number of third-party service providers
           (&quot;sub-processors&quot;) to host and operate the Services. Each
-          sub-processor is bound by a written agreement that limits its use of
-          Customer Data to the purpose listed below and requires security
-          measures no less protective than our own. This page lists every
-          sub-processor that may process Customer Data, what it processes, and
-          where.
+          sub-processor is bound by written terms on how Customer Data may be
+          used and protected. This page lists every sub-processor that may
+          process Customer Data, what it processes, and where.
         </P>
         <P className="mt-4">
           Ockno&apos;s own production environment is hosted on Amazon Web
