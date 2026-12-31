@@ -448,8 +448,8 @@ export default function PrivacyPolicy() {
             platforms you connect, so purchases are counted once
           </li>
           <li>
-            Store data is held on encrypted storage, transferred over TLS,
-            reachable only with authenticated access, and backed up daily
+            Store data is held on encrypted storage, transferred over TLS, and
+            reachable only with authenticated access
           </li>
           <li>
             We honour Shopify&apos;s data requests: a customer&apos;s data is
