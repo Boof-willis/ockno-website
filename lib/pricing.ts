@@ -86,7 +86,7 @@ export const credits = (n: number | null | undefined) => (n ?? 0).toLocaleString
 export const dollars = (n: number | null | undefined) =>
   `$${(n ?? 0).toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
 
-/** A pass-through rate. Dollar amounts get cents; anything under a dollar keeps up to four
+/** A usage price. Dollar amounts get cents; anything under a dollar keeps up to four
  *  decimals so a per-minute or per-text rate is not rounded into a different price. */
 export function rate(n: number): string {
   if (n >= 1 || n === 0) return `$${n.toFixed(2)}`;

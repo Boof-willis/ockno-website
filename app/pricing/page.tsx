@@ -9,17 +9,18 @@ import { credits, dollars, fetchCatalog, plansForTier, rate, type Catalog, type 
 export const metadata: Metadata = {
   title: "Pricing | Ockno",
   description:
-    "Every Ockno plan includes every feature. Plans differ only in how many AI credits they include. Phone numbers, texting and calls are billed at the carriers' rates.",
+    "Every Ockno plan includes every feature. Plans differ only in how many AI credits they include. With phone numbers, texting and calls, you only pay for what you use.",
   alternates: { canonical: "/pricing" },
 };
 
-/* Pass-through rates, grouped the way someone thinks about them. Labels come from the catalog;
+/* Usage prices, grouped the way someone thinks about them. Labels come from the catalog;
    the groups and their order are this page's. A rate the catalog adds later still shows, under
    "Other". */
 const FEE_GROUPS: { title: string; keys: string[] }[] = [
   { title: "Phone numbers", keys: ["number_month", "tollfree_number_month"] },
   { title: "Texting", keys: ["sms_segment", "sms_inbound_segment", "mms", "mms_inbound"] },
   { title: "Calls", keys: ["voice_minute", "tracked_call_minute"] },
+  { title: "Transcribing", keys: ["call_transcript_minute", "merged_call_minute", "meeting_minute"] },
   { title: "Email and domains", keys: ["email_send", "custom_domain_month"] },
   { title: "Texting registration (carrier fees)", keys: ["a2p_brand", "a2p_campaign", "a2p_campaign_month"] },
 ];
@@ -40,6 +41,9 @@ const FEE_LABEL: Record<string, string> = {
   a2p_campaign_month: "Campaign upkeep",
   voice_minute: "Calls in the app",
   tracked_call_minute: "Tracked calls",
+  call_transcript_minute: "Calls in the app, on top of the call",
+  merged_call_minute: "Calls with the note taker",
+  meeting_minute: "Online meetings",
   email_send: "Email sent",
 };
 
@@ -209,7 +213,7 @@ export default async function PricingPage() {
           </div>
         </section>
 
-        {/* Pass-through rates */}
+        {/* Usage prices */}
         <section className="py-20 md:py-24 border-t border-border">
           <div className="max-w-[1440px] mx-auto px-6 grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             <div>
@@ -218,14 +222,13 @@ export default async function PricingPage() {
                 Numbers, texts and calls.
               </h2>
               <p className="mt-5 text-muted-foreground">
-                These are set by the phone carriers and billed with your plan. You only pay for what
-                you use.
+                These charges are billed with your plan. You only pay for what you use.
               </p>
             </div>
             <div>
               <div className="card-elevated overflow-hidden py-2">
                 <table className="w-full text-left text-sm">
-                  <caption className="sr-only">Phone number, texting, call and email rates</caption>
+                  <caption className="sr-only">Phone number, texting, call, transcribing and email rates</caption>
                   <thead className="sr-only">
                     <tr>
                       <th scope="col">Group</th>

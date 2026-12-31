@@ -17,7 +17,7 @@ type Row = {
 const INFRASTRUCTURE: Row[] = [
   {
     name: "Amazon Web Services",
-    purpose: "Cloud hosting: application servers, database, file storage, content delivery, secrets management, and authentication",
+    purpose: "Cloud hosting: application servers, database, file storage, content delivery, secrets management, and authentication. Sending and receiving email. Turning speech into text for calls, voicemails and media files, and for online meetings when Recall.ai can't",
     data: "All Customer Data",
     location: "United States (Oregon)",
   },
@@ -38,26 +38,26 @@ const INFRASTRUCTURE: Row[] = [
 const AI: Row[] = [
   {
     name: "Anthropic",
-    purpose: "Large language models that power the Ockno assistant",
-    data: "Questions sent to the assistant and the account context needed to answer them",
+    purpose: "AI models that power the Ockno assistant and Ockno's other AI features, such as describing media, website chat, automations, and writing up and checking calls and meetings",
+    data: "Questions sent to the assistant and the account context needed to answer them, images and stills from media files, website chats, customer reviews and messages, and transcripts of calls and meetings with the names of the business and the people on them",
     location: "United States",
   },
   {
     name: "OpenAI",
-    purpose: "Large language models that power the Ockno assistant",
-    data: "Questions sent to the assistant and the account context needed to answer them",
+    purpose: "AI models that power the Ockno assistant and Ockno's other AI features, such as describing media, website chat, automations, and writing up and checking calls and meetings, and creating images",
+    data: "Questions sent to the assistant and the account context needed to answer them, images and stills from media files, website chats, customer reviews and messages, and transcripts of calls and meetings with the names of the business and the people on them, and the pictures and prompts you choose to create images from",
     location: "United States",
   },
   {
     name: "Google",
-    purpose: "Large language models that power the Ockno assistant",
-    data: "Questions sent to the assistant and the account context needed to answer them",
+    purpose: "AI models that power the Ockno assistant and Ockno's other AI features, such as describing media, website chat, automations, and writing up and checking calls and meetings",
+    data: "Questions sent to the assistant and the account context needed to answer them, images and stills from media files, website chats, customer reviews and messages, and transcripts of calls and meetings with the names of the business and the people on them",
     location: "United States",
   },
   {
     name: "fal.ai",
-    purpose: "Image and video generation for ad creatives",
-    data: "Ad images, prompts, and brand assets you choose to generate from",
+    purpose: "Image, video, music, sound effect and voice-over generation, and turning speech into text when Amazon Web Services can't start transcribing a media file. fal.ai can pass the content to the company that makes the AI model used: Google, ByteDance, Kling, Alibaba, ElevenLabs, HeyGen or Ideogram",
+    data: "Ad images, stills from your clips, prompts, scripts, voice-overs and brand assets you choose to generate from, and the sound of media files to transcribe",
     location: "United States",
   },
   {
@@ -76,16 +76,16 @@ const AI: Row[] = [
 
 const MESSAGING: Row[] = [
   {
-    name: "Mailgun",
-    purpose: "Transactional and automation email delivery",
-    data: "Recipient email addresses and message content",
+    name: "Twilio",
+    purpose: "Phone calls and call recording, SMS and MMS delivery, phone number provisioning, registering a business for texting, and verifying phone numbers a business or team member adds",
+    data: "Phone numbers, contact names shown or spoken as a call rings, message content, call audio and voicemails, and the details a texting registration needs, including the name, job title, email address and phone number of a person at the business",
     location: "United States",
   },
   {
-    name: "Twilio",
-    purpose: "Phone calls, SMS and MMS delivery, and phone number provisioning",
-    data: "Phone numbers, message content, and call audio",
-    location: "United States",
+    name: "Recall.ai (Hyperdoc Inc.)",
+    purpose: "Runs the Ockno Note Taker in online meetings: joins, records and transcribes",
+    data: "Meeting links and start times, meeting sound and transcripts, the names of the people in a meeting and what each person does in the meeting, such as joining, speaking or turning on a camera, meeting titles and chat messages",
+    location: "United States (Oregon)",
   },
   {
     name: "Expo",
@@ -151,7 +151,7 @@ function Table({ rows }: { rows: Row[] }) {
 
 export default function SubProcessors() {
   return (
-    <LegalShell title="Sub-processors" lastUpdated="December 30, 2026">
+    <LegalShell title="Sub-processors" lastUpdated="December 31, 2026">
       <section>
         <H2>Overview</H2>
         <P>
@@ -182,8 +182,12 @@ export default function SubProcessors() {
           language models from the providers below. A request includes the
           question, the conversation it belongs to, and the parts of your account
           needed to answer it, such as campaign metrics or contact records you
-          ask about. Anthropic, OpenAI, Google, and Amazon Web Services do not
-          use data sent through their APIs to train their models.
+          ask about. When a business has call transcribing on, Ockno can send
+          the transcript of a call or meeting to Anthropic, OpenAI or Google to
+          write notes and tasks, to correct who said what and, if no message was
+          played or posted, to check that people were told about the recording.
+          Anthropic, OpenAI, Google, and Amazon Web Services do not use data
+          sent through their APIs to train their models.
         </P>
         <Table rows={AI} />
       </section>

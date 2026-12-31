@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalShell title="Privacy Policy" lastUpdated="December 30, 2026">
+    <LegalShell title="Privacy Policy" lastUpdated="December 31, 2026">
       <section>
         <H2>Introduction</H2>
         <P>
@@ -42,6 +42,22 @@ export default function PrivacyPolicy() {
             <strong className="text-white">CRM Data:</strong>{" "}Contact records,
             lead information, and disposition data that you choose to sync from
             your connected CRM (such as GoHighLevel).
+          </li>
+          <li>
+            <strong className="text-white">Calls and Meetings:</strong>{" "}
+            Recordings, voicemails, transcripts, notes and tasks from a
+            business&apos;s phone calls and online meetings, the title of an
+            online meeting and the names of the people in the meeting, and the
+            cell phone number a team member gives to take calls, to add the
+            Ockno Note Taker to calls or to show as caller ID. See <A href="#calls-and-meetings">Calls and Online Meetings</A>{" "}
+            below.
+          </li>
+          <li>
+            <strong className="text-white">Time and Pay:</strong>{" "}
+            If your business turns on time tracking, your team&apos;s clock-in
+            and clock-out times, breaks, the jobs the time was spent on, notes,
+            and changes to those times. Also your team&apos;s pay rates, weekly
+            pay, pay adjustments and shares of tips.
           </li>
           <li>
             <strong className="text-white">Communications:</strong>{" "}Information
@@ -154,28 +170,42 @@ export default function PrivacyPolicy() {
             page lists each one.
           </li>
           <li>
-            <strong className="text-white">With AI Providers:</strong>{" "}When you
-            use Ockno&apos;s AI features, your request and the parts of your
-            account needed to answer it are sent to our AI model providers:
-            Anthropic, OpenAI, and Google for the assistant, fal.ai for images and
-            video you ask it to create, and Amazon Web Services for searching the
-            business knowledge saved in your workspace. Anthropic, OpenAI,
-            Google, and Amazon Web Services do not use data sent through their
-            APIs to train their models.
+            <strong className="text-white">With AI Providers:</strong>{" "}
+            When you use Ockno&apos;s AI features, your request and the parts of
+            your account needed to answer the request are sent to our AI model
+            providers: Anthropic, OpenAI, and Google for the assistant and
+            Ockno&apos;s other AI features, OpenAI and fal.ai for images you ask
+            Ockno to create, fal.ai for video, music, sound effects and
+            voice-overs, HeyGen for clones you make and what you create with a
+            clone, and Amazon Web Services for turning speech into text and for
+            searching the business knowledge saved in your workspace. fal.ai
+            also turns speech into text when Amazon Web Services can&apos;t
+            start transcribing a media file. fal.ai can pass what Ockno sends to
+            the company that makes the AI model used, such as Google, ByteDance,
+            Kling, Alibaba, ElevenLabs or HeyGen. Ockno also sends some
+            information to Anthropic, OpenAI or Google without a separate
+            request from you: pictures and stills from videos you add, to
+            describe the files; your customers&apos; reviews, to learn what
+            customers say; and transcripts of calls and meetings. Anthropic,
+            OpenAI, Google, and Amazon Web Services do not use data sent through
+            their APIs to train their models.
           </li>
           <li>
             <strong className="text-white">With AI Apps You Connect:</strong>{" "}
             When you connect an AI app such as Claude or ChatGPT to Ockno, the
-            app receives the answers to the requests it makes on your behalf.
-            See <A href="#connected-ai-apps">Connected AI Apps</A> below.
+            app receives the answers to the requests the app makes on your
+            behalf, and any calls you or your team set Ockno to send to the app. See{" "}
+            <A href="#connected-ai-apps">Connected AI Apps</A> below.
           </li>
           <li>
-            <strong className="text-white">
-              With Communications Providers:
-            </strong>{" "}
-            Calls and texts you make through Ockno are carried by Twilio, and
-            email by Mailgun. Notifications to the Ockno iPhone app are
-            delivered through Expo and Apple&apos;s push notification service.
+            <strong className="text-white">With Communications Providers:</strong>{" "}
+            Calls and texts you make or receive through Ockno are carried by
+            Twilio, and email by Amazon Web Services. Twilio also records
+            voicemails, and records calls when a call recording or call
+            transcribing setting is on. Recall.ai joins, records and transcribes
+            the online meetings the Ockno Note Taker goes to. Notifications to
+            the Ockno iPhone app are delivered through Expo and Apple&apos;s
+            push notification service.
           </li>
           <li>
             <strong className="text-white">For Legal Compliance:</strong>{" "}When
@@ -220,27 +250,45 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             We use information received from Google APIs only to provide and
-            improve the feature you connected it for. We do not sell it, we do
-            not use it for our own advertising, and we do not use it to train
-            generalized artificial intelligence or machine learning models
+            improve the features in Ockno that you and your team use. We do not
+            sell that information or use it for our own advertising. We do not
+            use information received from Google APIs, including Google
+            Workspace APIs, to develop, improve or train generalized or
+            non-personalized artificial intelligence or machine learning models
           </li>
           <li>
             We do not share information received from Google APIs with third
             parties, except the providers that host and process data for our
-            platform under confidentiality obligations, or where required by law
+            platform under confidentiality obligations, Recall.ai for the Ockno
+            Note Taker as described under Google Calendar below, the people and
+            services you or your team choose to share the information with, such
+            as a customer you invite or an AI app that you or a teammate
+            connects, or where required by law
           </li>
           <li>
             Because Ockno is an AI-operated platform, information from these
-            connections is sent to our AI processors — currently Anthropic
-            (Claude) and Amazon Web Services — to produce the reports,
-            recommendations, and content you ask for. For example, analyzing the
-            performance of a connected Google Ads account, reading a video you
-            imported from Drive so ad copy can reference what it shows, or reading
-            rows from a spreadsheet you linked so a follow-up can reference them.
-            These
-            providers act on our instructions under agreements that prohibit them
-            from using your data to train their models, and we send only what a
-            given task requires
+            connections is sent to our AI processors, to produce the reports,
+            recommendations, and content you ask for and for work Ockno starts
+            by itself, such as describing a video you import. Anthropic, OpenAI
+            or Google receives the information, depending on which
+            company&apos;s AI model does the work. Amazon Web Services turns
+            speech into text, and makes the business knowledge saved in your
+            workspace searchable, including what Ockno saves from your Google
+            Ads results and Google reviews. fal.ai or OpenAI receives a file you
+            imported when you create images, video or music from the file,
+            depending on the AI model you pick. fal.ai can pass the file to the
+            company that makes the model, such as Google, ByteDance, Kling or
+            Alibaba. fal.ai also receives the sound of a file when Amazon Web
+            Services can&apos;t start transcribing the file. HeyGen receives a
+            video or voice recording you imported when you make a clone from the
+            file. For example, analyzing the performance of a connected Google
+            Ads account, reading a video you imported from Drive so ad copy can
+            reference what it shows, or reading rows from a spreadsheet you
+            linked so a follow-up can reference them. Anthropic, OpenAI, Google
+            and Amazon Web Services act on our instructions under agreements
+            that prohibit training AI models on your data. fal.ai and HeyGen
+            have confirmed to us in writing that what Ockno sends is not used to
+            train AI models. We send only what a given task requires
           </li>
           <li>
             You can revoke Ockno&apos;s access at any time from your Google
@@ -323,16 +371,72 @@ export default function PrivacyPolicy() {
         </P>
 
         <H3>Google Calendar</H3>
-        <P>
-          When you connect Google Calendar for booking, Ockno reads your list of
-          calendars and your free/busy availability to offer open times, and
-          creates, updates, and cancels the booking events that are scheduled
-          through Ockno, including Google Meet links for those events. For
-          events that were not created through Ockno, we do not read the name,
-          description, place or guests. If you take appointments on a calendar
-          with double booking turned on, Ockno asks you first, and only after
-          you agree reads when those events start and end and whether they count
-          as busy.
+        <P className="mb-4">
+          When you connect Google Calendar, Ockno reads and saves your list of
+          calendars. Ockno reads when you are busy, to offer open times and to
+          show your team when you are busy. Ockno starts with every calendar you
+          own, and you can change which calendars count. Open and busy times can
+          be sent to an AI model when an AI assistant in Ockno looks for a time
+          to book, and to an AI app that you or a teammate connects.
+        </P>
+        <P className="mb-4">
+          If you turn on two-way sync, Ockno also creates, updates and cancels
+          events on your Google Calendar for the appointments you host in Ockno,
+          including their Google Meet links, and for the meetings, busy time and
+          time off you add in Ockno, unless you choose to keep one only in
+          Ockno. An appointment&apos;s event can include the customer&apos;s
+          name, email address, phone number, notes and answers to your booking
+          questions, the services booked and their prices, the address or
+          meeting link, and the email addresses of the other people invited.
+        </P>
+        <P className="mb-4">
+          For events that were not created through Ockno, Ockno never asks
+          Google for the description, the place, or the names or email addresses
+          of the other guests. Two features read more than when you are busy,
+          and each one only after you agree in a window of its own:
+        </P>
+        <UL>
+          <li>
+            <strong className="text-white">Double booking:</strong>{" "}
+            If you take appointments on a booking calendar in Ockno that has
+            double booking turned on, Ockno reads when each of your events
+            starts and ends and whether the event counts as busy. You can take
+            your answer back in your Google Calendar settings in Ockno.
+          </li>
+          <li>
+            <strong className="text-white">Show my Google events by name:</strong>{" "}
+            Ockno also reads each event&apos;s name, start and end, whether the
+            event is private, and your own reply to the invitation, to show the
+            event on your Ockno calendar. Ockno does not save the names or send
+            the names to an AI model. If you also turn on &quot;Show event
+            titles to teammates&quot;, Ockno reads the names when a teammate
+            opens the team&apos;s calendar as well, and your teammates see the
+            names, except the names of private events.
+          </li>
+        </UL>
+        <P className="mt-4 mb-4">
+          Shortly before an online appointment that the Ockno Note Taker is set
+          to join, Ockno checks with Google that the appointment&apos;s event is
+          still on and when the event starts. If the appointment uses a Google
+          Meet link that Ockno made on your Google Calendar, Ockno sends the
+          link and the start time to Recall.ai, the company that runs the note
+          taker, only after you agree in Ockno. The same goes for the start time
+          of any online appointment that was moved in Google Calendar. If you
+          paste the link yourself to record a meeting, Ockno sends the link for
+          that meeting. You agree once for each business. Your agreement covers
+          the online appointments you host in that business and every Google
+          Meet link Ockno made on your Google Calendar for that business, also
+          when somebody else sends a note taker to the link, until you withdraw
+          your agreement in Ockno. See <A href="#calls-and-meetings">Calls and Online Meetings</A> below.
+        </P>
+        <P className="mb-4">
+          When you disconnect the Google account your Ockno calendar uses, Ockno
+          deletes the saved sign-in and the list of calendars for that account.
+          If you switched from another Google account before, the sign-in and
+          the list of calendars for the earlier account stay saved until you
+          switch back and disconnect. Your appointments stay in Ockno with their
+          Google Meet links, and events already on your Google Calendar stay
+          there.
         </P>
 
         <H3>Google Drive</H3>
@@ -468,6 +572,165 @@ export default function PrivacyPolicy() {
         </P>
       </section>
 
+      <section id="calls-and-meetings">
+        <H2>Calls and Online Meetings</H2>
+        <P className="mb-4">
+          A business can use Ockno to record and transcribe its phone calls and
+          online meetings, and to write notes and tasks from them. Call
+          transcribing is off until an owner or admin of the business turns the
+          setting on. Recordings, transcripts and notes contain information
+          about everyone on the call, including people who do not use Ockno. In
+          this section, &quot;call&quot; includes an online meeting, a team
+          member is a person who uses Ockno for the business, and owners and
+          admins include those of an agency that manages the business in Ockno.
+        </P>
+        <UL>
+          <li>
+            <strong className="text-white">What Ockno records:</strong>{" "}
+            With call transcribing on, Ockno can record phone calls a team
+            member makes or answers in Ockno or through the business&apos;s
+            Ockno number, cell phone calls a team member adds the Ockno Note
+            Taker to, and online meetings the note taker joins. Each team member
+            chooses which of their own calls are transcribed. Ockno does not
+            record any other cell phone call. Separately, a business can set an
+            Ockno number to record its phone calls. Such a recording is called a
+            number&apos;s own recording below, and goes on when a team member
+            stops the transcribing. Callers can also leave voicemails, which
+            Ockno saves and turns into text where possible.
+          </li>
+          <li>
+            <strong className="text-white">Online meetings:</strong>{" "}
+            Recall.ai (Hyperdoc Inc.) runs the note taker in Google Meet and
+            Zoom. Ockno sends Recall.ai the meeting&apos;s link and, for an
+            appointment booked in Ockno, the start time. The note taker joins as
+            a participant, records the sound and not the video, and transcribes
+            what is said. Recall.ai also receives the meeting&apos;s title and
+            chat messages, the names of the people in the meeting, and what each
+            person does there, such as joining, speaking or turning on a camera.
+          </li>
+          <li>
+            <strong className="text-white">Telling people:</strong>{" "}
+            Unless the business turns announcements off, Ockno plays a message
+            on a phone call, and the note taker posts &quot;I&apos;m using Ockno
+            to take notes.&quot; in a meeting&apos;s chat, where the meeting
+            allows chat. The message for a number&apos;s own recording has a
+            separate setting. The standard message on a call that may be
+            transcribed says that the call may be recorded and transcribed, and
+            a business can write its own. With the note taker, recording starts
+            a few seconds before the message. A person who is connected to a
+            phone call after the message has played does not hear the message,
+            though Ockno counts everyone as told. The business is responsible
+            for telling people that they are being recorded and for getting any
+            consent the law requires.
+          </li>
+          <li>
+            <strong className="text-white">When there was no message:</strong>{" "}
+            AI looks in the transcript for a sign that the other people knew. If
+            AI finds none, the transcript and the recording made for call
+            transcribing stay closed until the team member confirms that the
+            other people were told. Ockno deletes both after about 30 days if
+            the team member does not confirm.
+          </li>
+          <li>
+            <strong className="text-white">Who processes calls:</strong>{" "}
+            Twilio carries and records phone calls and voicemails. Amazon Web
+            Services stores all recordings, and turns phone calls and voicemails
+            into text, and an online meeting only when Recall.ai can&apos;t.
+            Ockno sends transcripts to Anthropic, OpenAI or Google to write
+            notes and tasks, to correct who said what, and to check that people
+            were told. With a transcript, Ockno can send the names of the
+            business and the people on the call, the date, and open tasks with
+            the same contacts. A team member can turn AI notes off. Ockno then
+            sends a transcript only when there was no message, or when somebody
+            who can open the call asks Ockno to write notes. Notes and tasks can
+            be sent to these companies again when a team member asks
+            Ockno&apos;s assistant about the contact.
+          </li>
+          <li>
+            <strong className="text-white">Voices and names:</strong>{" "}
+            When the note taker is on a phone call, or when Recall.ai can&apos;t
+            transcribe an online meeting, Amazon Web Services tells the voices
+            apart by sound and numbers each voice for that call only. AI
+            suggests which voice is the team member&apos;s, and the team member
+            can correct the choice and, on a phone call, match other voices to
+            contacts. Ockno makes no voice profile of anyone from a call and
+            does not compare voices between calls. Ockno compares names used in
+            a call with the business&apos;s contacts and appointments, to
+            suggest who the call was with.
+          </li>
+          <li>
+            <strong className="text-white">Who can open a call:</strong>{" "}
+            The team member whose call it was, the business&apos;s owners and
+            admins, and team members the business allows to see everyone&apos;s
+            calls. A team member can mark a call as private, if the business
+            allows private calls. Only that team member can open a private call,
+            or a note taker call until the team member says who the call was
+            with. Tasks a team member adds from any other call can be read by
+            everyone on the team who can see the business&apos;s tasks.
+            Voicemails, and a number&apos;s own recordings except those of
+            private calls, can be played by team members who can see the
+            business&apos;s calls and by Ockno&apos;s support staff. Our support
+            staff can open other recordings, transcripts and call notes only
+            through the account of a person who can open the call and has
+            support access turned on. Anyone who has a voicemail&apos;s web
+            address can play the voicemail. The start of a voicemail&apos;s text
+            is included in alerts to the team, by push notification, email or
+            Slack. Deleting the voicemail does not take back alerts already sent
+            to a phone, by email or by Slack.
+          </li>
+          <li>
+            <strong className="text-white">Sending calls to other services:</strong>{" "}
+            A team member can set Ockno to send finished calls to an AI
+            assistant, such as Claude or Perplexity, or to a web address. An
+            owner or admin can do the same for the whole team&apos;s calls,
+            except private calls. Ockno sends the names on the call, or a phone
+            number or email address where there is no name, the date, length,
+            notes and tasks, and the transcript if chosen. A web address also
+            receives the contact&apos;s details. The service handles what Ockno
+            sends under the service&apos;s own terms, and deleting a call in
+            Ockno does not delete what Ockno already sent.
+          </li>
+          <li>
+            <strong className="text-white">How long calls are kept:</strong>{" "}
+            Ockno deletes a recording made for call transcribing after about 30
+            days, unless the business chooses 90 days, one year or never, or
+            someone keeps the recording. Once Ockno has saved a copy, Ockno asks
+            Twilio or Recall.ai to delete the original. Recall.ai deletes a
+            recording and transcript within about 7 days in any case, and keeps
+            the meeting&apos;s link with no end date. The company that
+            transcribes for Recall.ai deletes the sound after transcribing it,
+            but can keep data for up to 3 days if that deletion fails. Limited
+            billing and log records can remain. Transcripts, notes and tasks
+            stay until someone deletes them, and the call itself stays in the
+            call history. A single note or task that is deleted is hidden, and
+            stays in our database. Deleting a contact does not delete the
+            contact&apos;s calls. Voicemails and a number&apos;s own recordings
+            have no end date, at Ockno or at Twilio. Deleting a voicemail erases
+            the recording and the text, at Ockno and at Twilio. The business has
+            to ask us to erase a number&apos;s own recording.
+          </li>
+          <li>
+            <strong className="text-white">When a team member leaves or a workspace closes:</strong>{" "}
+            About 30 days after a team member leaves, Ockno deletes the
+            transcripts, notes and recordings made for call transcribing of that
+            team member&apos;s private calls, and of note taker calls where the
+            team member never said who the call was with. When a workspace is
+            deactivated or deleted, or a business asks us to close its account,
+            Ockno starts deleting all of the workspace&apos;s data in Ockno 30
+            days later, including calls and voicemails. Ockno keeps the
+            workspace&apos;s name, billing and usage records, support requests,
+            and files the organization itself uses.
+          </li>
+          <li>
+            <strong className="text-white">If a business recorded you:</strong>{" "}
+            The business decides how the recording is used and, within these
+            limits, how long the recording is kept. For a copy or for deletion,
+            contact the business. You can also contact us using the details at
+            the end of this policy.
+          </li>
+        </UL>
+      </section>
+
       <section id="mobile-app">
         <H2>Ockno iPhone App</H2>
         <P className="mb-4">
@@ -491,6 +754,11 @@ export default function PrivacyPolicy() {
             record of each call (the phone numbers, time, and length). If a
             caller leaves a voicemail, the recording and a written transcript are
             saved to your workspace.
+            Your settings and your business&apos;s settings decide whether calls
+            are also recorded and transcribed. When a call is transcribed,
+            Ockno&apos;s servers can send the transcript to an AI provider after
+            the call, and the AI data sharing setting in the app does not change
+            that. See <A href="#calls-and-meetings">Calls and Online Meetings</A> above.
           </li>
           <li>
             <strong className="text-white">Camera, photos, and files:</strong>{" "}
@@ -543,25 +811,30 @@ export default function PrivacyPolicy() {
         </P>
         <UL>
           <li>
-            <strong className="text-white">You choose:</strong>{" "}An app connects
-            only after you sign in to Ockno and allow it on Ockno&apos;s consent
-            screen, which shows the app and what it is asking for. Reading is
-            always included. These are separate choices you can leave off:
-            working in the Studio; building forms; building automations; setting
-            up your email domain, phone numbers and texting registration; adding
-            to what Ockno knows about your business; working on ads; updating
-            contacts, opportunities and tasks; checking for new events; reading,
-            drafting and sending messages from your Inbox; drafting and sending
-            documents for signature; adding files; and creating with
-            Ockno&apos;s AI.
+            <strong className="text-white">You choose:</strong>{" "}
+            An app connects only after you sign in to Ockno and allow it on
+            Ockno&apos;s consent screen, which shows the app and what it is
+            asking for. Reading is always included, except your Inbox
+            conversations, the text of your documents, the notes and transcripts
+            of your calls, and what belongs to another choice, such as new
+            events. These are separate choices you can leave off: working in the
+            Studio; building forms and landing pages; building automations,
+            pipelines and calendars; setting up your email domain, phone numbers
+            and texting registration; adding to what Ockno knows about your
+            business; working on ads; updating contacts, opportunities, tasks
+            and appointments; checking for new events; reading, drafting and
+            sending messages from your Inbox; reading the notes and transcripts
+            of your calls; drafting and sending documents for signature; adding
+            files; and creating with Ockno&apos;s AI.
           </li>
           <li>
-            <strong className="text-white">What the app receives:</strong>{" "}Only
-            the answers to the requests it makes, drawn from the businesses your
-            Ockno account can see and limited to what you allowed. That can
-            include personal information in your workspace, such as your
-            contacts&apos; names, phone numbers and email addresses, when the app
-            asks about them for you.
+            <strong className="text-white">What the app receives:</strong>{" "}
+            The answers to the requests the app makes, drawn from the businesses
+            your Ockno account can see and limited to what you allowed, and any
+            calls Ockno is set to send to the app. That can include personal
+            information in your workspace, such as your contacts&apos; names,
+            phone numbers and email addresses, when the app asks about them for
+            you.
           </li>
           <li>
             <strong className="text-white">What Ockno keeps about a
@@ -666,6 +939,18 @@ export default function PrivacyPolicy() {
             that nobody sends is deleted after 30 days.
           </li>
           <li>
+            <strong className="text-white">Calls:</strong>{" "}
+            If you allow an app to read your calls, the app can read the notes,
+            tasks and transcripts of the finished calls and meetings your Ockno
+            account can open, once a contact is saved on the call, including the
+            names of the people on the call. This choice starts off. An app can
+            read a private call only if the call is yours. With this choice on,
+            an app can also ask Ockno to tell the app when a call is ready, and
+            can change whose calls are sent to the app. Tasks from calls that
+            are not private are part of your task list, which every connected
+            app can read.
+          </li>
+          <li>
             <strong className="text-white">Documents:</strong>{" "}If you allow
             it, an app can read the full text of the documents your Ockno
             account can open, write new drafts, and change drafts, including
@@ -681,17 +966,19 @@ export default function PrivacyPolicy() {
             the AI model providers listed under How We Share Your Information.
           </li>
           <li>
-            <strong className="text-white">Files:</strong>{" "}An app can add a
-            file to your workspace&apos;s media library: text the app wrote, a
-            file you gave the app, or a file at a public web link, which Ockno
-            fetches and copies. A file an app adds is treated like one you
-            upload yourself, and nothing in the library marks the file as added
-            by an app. As with your own uploads, images and video are described
-            automatically by one of the AI model providers listed under How We
-            Share Your Information, and speech in video and audio is transcribed
-            by Amazon Web Services. Every file in the library has its own web
-            address, and anyone who has that address can open the file without
-            signing in. An app can&apos;t delete, rename or move files.
+            <strong className="text-white">Files:</strong>{" "}
+            An app can add a file to your workspace&apos;s media library: text
+            the app wrote, a file you gave the app, or a file at a public web
+            link, which Ockno fetches and copies. A file an app adds is treated
+            like one you upload yourself, and nothing in the library marks the
+            file as added by an app. As with your own uploads, images and video
+            are described automatically by one of the AI model providers listed
+            under How We Share Your Information, and speech in video and audio
+            is transcribed by Amazon Web Services, or by fal.ai when Amazon Web
+            Services can&apos;t start transcribing a file. Every file in the
+            library has its own web address, and anyone who has that address can
+            open the file without signing in. An app can&apos;t delete, rename
+            or move files.
           </li>
           <li>
             <strong className="text-white">Phone numbers and texting
@@ -721,8 +1008,11 @@ export default function PrivacyPolicy() {
             Once an answer reaches the app, the app&apos;s provider (for example
             Anthropic for Claude or OpenAI for ChatGPT) handles it under its own
             terms and privacy policy. Ockno does not sell your information to
-            these providers and does not send them anything the app did not ask
-            for.
+            these providers. Through the connection, an app&apos;s provider
+            receives only what the app asks for and the calls Ockno is set to
+            send. Anthropic, OpenAI and Google also receive information as
+            Ockno&apos;s own AI providers, as described under How We Share Your
+            Information.
           </li>
           <li>
             <strong className="text-white">How long it is kept:</strong>{" "}Access
@@ -737,6 +1027,10 @@ export default function PrivacyPolicy() {
             Every token issued to that app is deleted at once and its next
             request is refused. You can also remove Ockno inside the app.
             Deleting your Ockno account disconnects every app the same way.
+            If you gave Ockno an assistant&apos;s web address to send your calls
+            to, disconnecting the app does not stop Ockno from sending calls to
+            that address. Remove the assistant under &quot;Send your calls to
+            your AI assistant&quot; to stop the calls.
           </li>
         </UL>
         <P className="mt-4">
@@ -754,6 +1048,10 @@ export default function PrivacyPolicy() {
           agreements.
         </P>
         <P className="mt-4">
+          Recordings, transcripts and notes of calls and meetings are kept as
+          described under Calls and Online Meetings above.
+        </P>
+        <P className="mt-4">
           Lead and attribution data synced through our platform is retained
           according to your subscription plan and settings. You may request
           deletion of your data at any time by contacting us.
@@ -764,6 +1062,11 @@ export default function PrivacyPolicy() {
           previously synced from that service (for example cached campaign
           performance metrics) is deleted within 30 days of the disconnection
           unless we are required to keep it by law.
+          Appointments are part of your Ockno calendar and are kept after you
+          disconnect Google Calendar, with their Google Meet links, the
+          identifiers of the Google event and calendar, a record of whose Google
+          Calendar each link came from, and the start time of an appointment
+          that was moved in Google Calendar.
         </P>
       </section>
 

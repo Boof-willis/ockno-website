@@ -367,7 +367,7 @@ export default function AiApps() {
           <li>Change your website, or publish anything on it</li>
           <li>Modify campaigns in your ad accounts without your approval in Ockno, except pausing campaigns</li>
           <li>Delete contacts, opportunities, tasks, documents or files</li>
-          <li>Change a pipeline&apos;s stages, pages or settings</li>
+          <li>Publish a calendar or a landing page</li>
           <li>Connect or disconnect accounts</li>
           <li>Spend anything but your AI credits, texts or emails unless you approve the charge in Ockno</li>
         </UL>
