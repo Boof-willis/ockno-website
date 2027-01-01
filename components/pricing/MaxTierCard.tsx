@@ -6,8 +6,8 @@ import { credits, dollars } from "@/lib/pricing";
 import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 
 /**
- * The Max tier is five plans sold as one card: a slider picks how many credits, and the price and
- * the per-credit saving move with it. Same maths as the app's plan picker, from the same catalog.
+ * The Max tier is five plans sold as one card: a slider picks how many credits, and the price, the
+ * transcribing minutes and the per-credit saving move with it. Same maths as the app's plan picker, from the same catalog.
  * The button signs up with the step the slider is on.
  */
 export default function MaxTierCard({ steps, tagline }: { steps: CatalogPlan[]; tagline: string | null }) {
@@ -31,6 +31,9 @@ export default function MaxTierCard({ steps, tagline }: { steps: CatalogPlan[]; 
         <span className="text-sm text-muted-foreground">a month</span>
       </div>
       <p className="mt-1 text-sm text-foreground tabular-nums">{credits(plan.included_credits)} AI credits a month</p>
+      {!!plan.included_transcribing_minutes && (
+        <p className="mt-1 text-sm text-foreground tabular-nums">{credits(plan.included_transcribing_minutes)} transcribing minutes a month</p>
+      )}
 
       <label className="mt-6 block">
         <span className="sr-only">How many AI credits a month</span>

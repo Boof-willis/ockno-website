@@ -6,12 +6,17 @@ import { SIGNUPS_OPEN, signupUrl } from "@/lib/links";
 import MaxTierCard from "@/components/pricing/MaxTierCard";
 import { credits, dollars, fetchCatalog, plansForTier, rate, type Catalog, type CatalogFee, type CatalogPlan } from "@/lib/pricing";
 
-export const metadata: Metadata = {
-  title: "Pricing | Ockno",
-  description:
-    "Every Ockno plan includes every feature. Plans differ only in how many AI credits they include. With phone numbers, texting and calls, you only pay for what you use.",
-  alternates: { canonical: "/pricing" },
-};
+/** The words about transcribing minutes are said only once the price list has them. */
+const hasMinutes = (c: Catalog) => !!plansForTier(c, "base")[0]?.included_transcribing_minutes;
+const differ = (c: Catalog) => `Plans differ only in how many AI credits ${hasMinutes(c) ? "and transcribing minutes " : ""}they include.`;
+
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    title: "Pricing | Ockno",
+    description: `Every Ockno plan includes every feature. ${differ(await fetchCatalog())} With phone numbers, texting and calls, you only pay for what you use.`,
+    alternates: { canonical: "/pricing" },
+  };
+}
 
 /* Usage prices, grouped the way someone thinks about them. Labels come from the catalog;
    the groups and their order are this page's. A rate the catalog adds later still shows, under
@@ -20,7 +25,7 @@ const FEE_GROUPS: { title: string; keys: string[] }[] = [
   { title: "Phone numbers", keys: ["number_month", "tollfree_number_month"] },
   { title: "Texting", keys: ["sms_segment", "sms_inbound_segment", "mms", "mms_inbound"] },
   { title: "Calls", keys: ["voice_minute", "tracked_call_minute"] },
-  { title: "Transcribing", keys: ["call_transcript_minute", "merged_call_minute", "meeting_minute"] },
+  { title: "Transcribing", keys: ["transcribing_minute", "call_transcript_minute", "merged_call_minute", "meeting_minute"] },
   { title: "Email and domains", keys: ["email_send", "custom_domain_month"] },
   { title: "Texting registration (carrier fees)", keys: ["a2p_brand", "a2p_campaign", "a2p_campaign_month"] },
 ];
@@ -41,6 +46,7 @@ const FEE_LABEL: Record<string, string> = {
   a2p_campaign_month: "Campaign upkeep",
   voice_minute: "Calls in the app",
   tracked_call_minute: "Tracked calls",
+  transcribing_minute: "Minutes past your plan's",
   call_transcript_minute: "Calls in the app, on top of the call",
   merged_call_minute: "Calls with the note taker",
   meeting_minute: "Online meetings",
@@ -65,6 +71,8 @@ function groupFees(fees: CatalogFee[]) {
 
 function faqs(c: Catalog) {
   const trial = c.plans.find((p) => p.tier === "trial");
+  const extra = c.fees.find((f) => f.key === "transcribing_minute");
+  const minutes = hasMinutes(c);
   return [
     {
       q: "What is an AI credit?",
@@ -72,15 +80,19 @@ function faqs(c: Catalog) {
     },
     {
       q: "What happens when I run out of credits?",
-      a: "AI pauses until your next billing date. Everything else keeps running: your numbers, texts, pages and automations. Moving up a plan adds credits straight away. There are no top-ups or overage charges, so a month never costs more than you expect.",
+      a: "AI pauses until your next billing date. Everything else keeps running: your numbers, texts, pages and automations. Moving up a plan adds credits straight away. There are no overage charges on credits.",
     },
     {
-      q: "Do unused credits roll over?",
-      a: "No. Credits reset at the start of each billing cycle.",
+      q: minutes ? "Do unused credits and minutes roll over?" : "Do unused credits roll over?",
+      a: `No. Credits ${minutes ? "and transcribing minutes " : ""}reset at the start of each billing cycle.`,
     },
+    ...(minutes && extra ? [{
+      q: "What are transcribing minutes?",
+      a: `They cover phone calls, calls with the Ockno Note Taker and online meetings. AI notes and tasks are included and use no credits. Your plan includes a set number of minutes each month, shared by everyone in your organization. After that, each extra minute costs ${rate(extra.price)}. The free trial doesn't include transcribing.`,
+    }] : []),
     {
       q: "Do I need a card to try it?",
-      a: `No. The free trial runs for ${c.trial_days} days with ${credits(trial?.included_credits)} credits and needs no card. Phone numbers and texting start when you choose a plan.`,
+      a: `No. The free trial runs for ${c.trial_days} days with ${credits(trial?.included_credits)} credits and needs no card. Phone numbers, texting and transcribing start when you choose a plan.`,
     },
     {
       q: "How are phone numbers and texts billed?",
@@ -101,7 +113,8 @@ function faqs(c: Catalog) {
   ];
 }
 
-function TierCard({ plan, cta, highlight = false }: { plan: CatalogPlan; cta: React.ReactNode; highlight?: boolean }) {
+/** `minutes`: the price list has transcribing minutes, so every card says how many, the trial's too. */
+function TierCard({ plan, cta, minutes, highlight = false }: { plan: CatalogPlan; cta: React.ReactNode; minutes: boolean; highlight?: boolean }) {
   const isTrial = plan.tier === "trial";
   return (
     <div className={`card-elevated relative flex flex-col p-7 md:p-8 ${highlight ? "ring-1 ring-primary/30" : ""}`}>
@@ -123,6 +136,11 @@ function TierCard({ plan, cta, highlight = false }: { plan: CatalogPlan; cta: Re
       <p className="mt-1 text-sm text-foreground tabular-nums">
         {credits(plan.included_credits)} AI credits {isTrial ? "to explore" : "a month"}
       </p>
+      {minutes && (
+        <p className={`mt-1 text-sm tabular-nums ${isTrial ? "text-muted-foreground" : "text-foreground"}`}>
+          {plan.included_transcribing_minutes ? `${credits(plan.included_transcribing_minutes)} transcribing minutes a month` : "Transcribing not included"}
+        </p>
+      )}
       <div className="mt-auto pt-8">{cta}</div>
     </div>
   );
@@ -138,6 +156,8 @@ export default async function PricingPage() {
   const groups = groupFees(catalog.fees);
   const qa = faqs(catalog);
   const maxTop = max[max.length - 1];
+  const minutes = hasMinutes(catalog);
+  const extra = catalog.fees.find((f) => f.key === "transcribing_minute");
 
   /* Each plan card signs up with that plan picked, by its catalog key. */
   const planCta = (plan: CatalogPlan, label: string, variant: "primary" | "ghost") => !SIGNUPS_OPEN ? null : (
@@ -169,7 +189,7 @@ export default async function PricingPage() {
               Every feature on every plan.
             </h1>
             <p className="mt-5 text-lg text-muted-foreground max-w-xl mx-auto text-balance">
-              Plans differ only in how many AI credits they include. The bigger the plan, the less each credit costs.
+              {differ(catalog)} The bigger the plan, the less each credit costs.
             </p>
             {SIGNUPS_OPEN && (
               <div className="mt-9 flex justify-center">
@@ -185,9 +205,9 @@ export default async function PricingPage() {
         <section aria-label="Plans" className="pb-10">
           <div className="max-w-[1440px] mx-auto px-6">
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-              {trial && <TierCard plan={trial} cta={planCta(trial, "Start free trial", "ghost")} />}
-              {base && <TierCard plan={base} cta={planCta(base, `Choose ${base.label}`, "ghost")} />}
-              {pro && <TierCard plan={pro} cta={planCta(pro, `Choose ${pro.label}`, "primary")} />}
+              {trial && <TierCard plan={trial} minutes={minutes} cta={planCta(trial, "Start free trial", "ghost")} />}
+              {base && <TierCard plan={base} minutes={minutes} cta={planCta(base, `Choose ${base.label}`, "ghost")} />}
+              {pro && <TierCard plan={pro} minutes={minutes} cta={planCta(pro, `Choose ${pro.label}`, "primary")} />}
               {max.length > 0 && <MaxTierCard steps={max} tagline={max[0].tagline} />}
             </div>
             {custom && maxTop && (
@@ -208,7 +228,8 @@ export default async function PricingPage() {
             )}
             <p className="mt-8 text-sm text-muted-foreground text-center text-balance max-w-xl mx-auto">
               Credits reset every billing cycle. When they run out, AI pauses until the cycle renews or
-              you move up a plan. There are no overage charges.
+              you move up a plan. There are no overage charges on credits.
+              {minutes && extra && ` Transcribing minutes reset too, and each minute past your plan's costs ${rate(extra.price)}.`}
             </p>
           </div>
         </section>

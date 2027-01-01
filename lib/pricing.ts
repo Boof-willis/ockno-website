@@ -19,6 +19,8 @@ export interface CatalogPlan {
   perks: string[];
   monthly_price_usd: number | null;
   included_credits: number | null;
+  /** Transcribing minutes a month. Missing or 0 on every plan until the API's price list has them. */
+  included_transcribing_minutes?: number | null;
   price_per_credit_cents: number | null;
   savings_pct_vs_base: number | null;
   purchasable: boolean;
